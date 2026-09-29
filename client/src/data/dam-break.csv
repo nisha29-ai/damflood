@@ -1,0 +1,501 @@
+location_id,dam_name,state,river,village,latitude,longitude,rainfall_mm,river_discharge_m3s,water_level_m,elevation_m,population_density_per_km2,infrastructure_count,distance_from_dam_km,flood_depth_m,water_velocity_mps,flood_arrival_time_hr,population_at_risk,risk_score,risk_level,safe_zone,evacuation_priority,emergency_action
+1,Alaknanda Dam,Andhra Pradesh,Narmada,Village_001,26.770193,85.089367,88.5,14530.1,3.84,596.9,1777.8,26,64.19,2.14,2.05,8.7,106,0.585,High,Not Recommended,High,Evacuate vulnerable population
+2,Tungabhadra Dam,Maharashtra,Godavari,Village_002,31.033262,77.683523,153.4,12264.7,10.36,445.7,153.7,13,57.07,3.25,2.25,7.05,44,0.584,High,Not Recommended,High,Evacuate vulnerable population
+3,Mahanadi Dam,Maharashtra,Mahanadi,Village_003,25.94907,87.507492,342.2,12894.9,13.95,1113.2,1565.4,17,74.57,2.76,2.16,9.59,77,0.7,Critical,Not Recommended,Immediate,Immediate evacuation
+4,Godavari Dam,Uttarakhand,Alaknanda,Village_004,19.44306,74.903887,44.8,13085.5,19.5,234.0,1054.5,21,98.12,2.09,1.96,13.91,248,0.486,Medium,Not Recommended,Moderate,Monitor and prepare
+5,Kaveri Dam,Maharashtra,Krishna,Village_005,23.540138,78.061542,175.6,16487.0,18.63,946.4,456.5,14,41.56,3.19,1.88,6.14,16,0.584,High,Not Recommended,High,Evacuate vulnerable population
+6,Mahanadi Dam,Telangana,Kaveri,Village_006,23.459709,77.782983,345.8,682.2,16.05,1112.4,2861.1,14,12.04,2.63,1.76,1.9,446,0.744,Critical,Not Recommended,Immediate,Immediate evacuation
+7,Narmada Dam,Odisha,Mahanadi,Village_007,15.394396,88.251565,81.4,8078.7,15.89,86.1,938.8,26,73.3,1.78,0.98,20.78,54,0.398,Medium,Not Recommended,Moderate,Monitor and prepare
+8,Godavari Dam,Himachal Pradesh,Krishna,Village_008,21.292331,79.795549,320.4,4179.6,13.72,156.3,752.0,3,43.5,3.05,1.21,9.99,113,0.552,High,Not Recommended,High,Evacuate vulnerable population
+9,Narmada Dam,Karnataka,Godavari,Village_009,21.720014,85.430061,202.0,11025.7,7.62,836.3,2511.3,8,55.94,1.77,0.91,17.08,674,0.473,Medium,Not Recommended,Moderate,Monitor and prepare
+10,Godavari Dam,Odisha,Alaknanda,Village_010,27.534742,82.103004,277.4,11955.7,6.58,267.9,2186.7,2,94.19,1.92,1.1,23.79,141,0.47,Medium,Not Recommended,Moderate,Monitor and prepare
+11,Krishna Dam,Odisha,Krishna,Village_011,17.351625,73.539585,116.3,16054.1,13.06,839.7,891.6,14,86.42,2.02,1.82,13.19,151,0.472,Medium,Not Recommended,Moderate,Monitor and prepare
+12,Narmada Dam,Karnataka,Kaveri,Village_012,25.216407,88.738561,148.1,14778.0,8.7,819.8,2684.1,5,46.18,2.46,1.51,8.49,628,0.567,High,Not Recommended,High,Evacuate vulnerable population
+13,Godavari Dam,Odisha,Tungabhadra,Village_013,31.624926,81.770749,114.1,3746.1,10.67,185.7,2630.9,19,28.43,2.06,2.18,3.62,635,0.635,High,Not Recommended,High,Evacuate vulnerable population
+14,Alaknanda Dam,Telangana,Tungabhadra,Village_014,14.426252,82.67646,314.5,4661.1,13.11,773.4,735.5,18,29.78,2.78,2.34,3.54,161,0.685,High,Not Recommended,High,Evacuate vulnerable population
+15,Godavari Dam,Himachal Pradesh,Tungabhadra,Village_015,25.050408,86.782443,31.1,7676.5,3.47,63.3,583.0,14,71.78,2.32,1.97,10.12,51,0.461,Medium,Not Recommended,Moderate,Monitor and prepare
+16,Alaknanda Dam,Himachal Pradesh,Narmada,Village_016,24.831092,83.465502,164.1,17326.7,6.49,918.7,1359.2,4,95.81,2.15,1.65,16.13,362,0.468,Medium,Not Recommended,Moderate,Monitor and prepare
+17,Mahanadi Dam,Telangana,Krishna,Village_017,28.0595,77.889852,203.2,1688.2,4.15,1145.7,1176.6,26,18.86,1.92,2.23,2.35,28,0.623,High,Not Recommended,High,Evacuate vulnerable population
+18,Tungabhadra Dam,Telangana,Mahanadi,Village_018,14.570447,83.766386,136.8,7435.6,5.81,620.1,2451.7,9,26.83,2.14,0.83,8.98,700,0.492,Medium,Not Recommended,Moderate,Monitor and prepare
+19,Godavari Dam,Karnataka,Godavari,Village_019,18.070084,81.446212,247.7,15921.5,18.46,1039.8,2934.5,3,23.03,2.56,1.99,3.21,79,0.675,High,Not Recommended,High,Evacuate vulnerable population
+20,Alaknanda Dam,Karnataka,Mahanadi,Village_020,29.072833,78.511734,324.3,11600.6,14.45,520.8,2323.8,15,49.59,2.4,2.54,5.42,469,0.74,Critical,Not Recommended,Immediate,Immediate evacuation
+21,Tungabhadra Dam,Uttarakhand,Kaveri,Village_021,17.933377,88.534414,25.2,16903.6,9.08,906.6,1260.9,29,83.0,2.0,1.88,12.26,199,0.509,High,Not Recommended,High,Evacuate vulnerable population
+22,Mahanadi Dam,Himachal Pradesh,Godavari,Village_022,24.778036,86.454125,55.7,9482.9,17.79,1172.3,1259.4,29,94.87,1.71,1.26,20.92,362,0.428,Medium,Not Recommended,Moderate,Monitor and prepare
+23,Tungabhadra Dam,Maharashtra,Godavari,Village_023,29.291667,87.082296,92.7,16798.5,5.74,1067.5,2532.3,4,80.09,1.86,1.62,13.73,120,0.482,Medium,Not Recommended,Moderate,Monitor and prepare
+24,Krishna Dam,Karnataka,Alaknanda,Village_024,29.82579,76.657563,230.4,3968.8,14.19,691.8,1323.1,13,36.64,3.25,2.01,5.06,372,0.665,High,Not Recommended,High,Evacuate vulnerable population
+25,Mahanadi Dam,Karnataka,Mahanadi,Village_025,16.882126,73.853849,94.0,1015.5,16.02,205.2,1921.7,24,45.51,1.23,2.26,5.59,388,0.55,High,Not Recommended,High,Evacuate vulnerable population
+26,Kaveri Dam,Odisha,Godavari,Village_026,29.878005,75.56825,338.9,13815.9,8.7,467.6,2333.0,11,59.29,3.74,1.45,11.36,696,0.728,Critical,Not Recommended,Immediate,Immediate evacuation
+27,Mahanadi Dam,Uttarakhand,Narmada,Village_027,24.278569,81.894464,65.0,10623.5,8.04,118.5,1625.2,3,78.47,3.0,1.12,19.46,270,0.446,Medium,Not Recommended,Moderate,Monitor and prepare
+28,Kaveri Dam,Odisha,Godavari,Village_028,19.722167,83.232965,30.7,9215.9,8.4,725.2,540.4,18,75.77,1.9,2.42,8.7,113,0.481,Medium,Not Recommended,Moderate,Monitor and prepare
+29,Godavari Dam,Andhra Pradesh,Narmada,Village_029,22.536653,74.465086,172.6,13461.5,9.14,101.4,1079.8,24,7.99,2.49,1.81,1.23,199,0.611,High,Not Recommended,High,Evacuate vulnerable population
+30,Mahanadi Dam,Telangana,Mahanadi,Village_030,29.47033,80.031989,243.7,11278.9,4.34,177.1,2047.0,19,86.97,3.34,1.19,20.3,500,0.624,High,Not Recommended,High,Evacuate vulnerable population
+31,Tungabhadra Dam,Maharashtra,Narmada,Village_031,23.026349,87.482268,309.6,7710.1,10.31,1186.1,399.1,19,45.94,2.7,2.3,5.55,89,0.654,High,Not Recommended,High,Evacuate vulnerable population
+32,Alaknanda Dam,Karnataka,Tungabhadra,Village_032,16.709421,74.953848,243.8,5369.0,18.84,1007.8,851.6,14,8.97,2.34,1.41,1.77,233,0.554,High,Not Recommended,High,Evacuate vulnerable population
+33,Godavari Dam,Karnataka,Mahanadi,Village_033,26.203944,73.347108,189.3,1880.9,13.1,803.9,2613.9,16,31.69,1.51,2.19,4.02,335,0.617,High,Not Recommended,High,Evacuate vulnerable population
+34,Mahanadi Dam,Karnataka,Alaknanda,Village_034,22.52728,77.86367,171.4,7800.1,14.6,168.2,382.6,18,90.37,2.55,2.32,10.82,45,0.564,High,Not Recommended,High,Evacuate vulnerable population
+35,Krishna Dam,Telangana,Tungabhadra,Village_035,16.858516,78.732546,101.2,8762.0,8.58,553.7,1685.5,7,97.08,2.98,2.39,11.28,459,0.595,High,Not Recommended,High,Evacuate vulnerable population
+36,Tungabhadra Dam,Odisha,Godavari,Village_036,18.447966,82.798163,185.2,6515.5,19.99,107.1,1798.3,11,77.46,3.31,0.87,24.73,491,0.52,High,Not Recommended,High,Evacuate vulnerable population
+37,Mahanadi Dam,Uttarakhand,Tungabhadra,Village_037,28.777692,74.694797,207.4,10389.4,16.12,681.6,2023.1,29,92.22,3.25,1.03,24.87,486,0.609,High,Not Recommended,High,Evacuate vulnerable population
+38,Kaveri Dam,Uttarakhand,Krishna,Village_038,15.142948,78.193093,179.2,13344.0,11.96,559.2,1711.9,16,45.72,2.53,1.87,6.79,67,0.607,High,Not Recommended,High,Evacuate vulnerable population
+39,Kaveri Dam,Uttarakhand,Kaveri,Village_039,21.677008,75.662767,84.4,14729.4,9.18,918.5,2338.4,21,59.96,3.04,1.33,12.52,406,0.592,High,Not Recommended,High,Evacuate vulnerable population
+40,Kaveri Dam,Uttarakhand,Godavari,Village_040,30.695569,87.730931,166.0,12140.8,10.73,58.0,2685.7,3,20.78,2.19,2.36,2.45,609,0.631,High,Not Recommended,High,Evacuate vulnerable population
+41,Mahanadi Dam,Telangana,Krishna,Village_041,19.05337,73.532419,329.9,15291.2,10.73,505.7,1498.6,27,69.77,2.29,2.65,7.31,241,0.736,Critical,Not Recommended,Immediate,Immediate evacuation
+42,Godavari Dam,Karnataka,Krishna,Village_042,18.321076,75.009258,119.4,8208.3,19.23,1152.1,2216.4,15,39.21,1.79,1.18,9.23,341,0.493,Medium,Not Recommended,Moderate,Monitor and prepare
+43,Narmada Dam,Telangana,Kaveri,Village_043,28.865295,80.69265,22.7,16865.1,19.49,1147.4,1958.7,25,74.88,3.5,1.55,13.42,373,0.606,High,Not Recommended,High,Evacuate vulnerable population
+44,Krishna Dam,Odisha,Narmada,Village_044,26.417556,87.872003,98.4,10473.8,16.68,679.7,1070.6,19,71.16,2.37,0.91,21.72,201,0.421,Medium,Not Recommended,Moderate,Monitor and prepare
+45,Tungabhadra Dam,Karnataka,Tungabhadra,Village_045,25.146826,77.174411,85.7,4292.0,18.05,615.0,2293.2,6,82.74,3.1,1.85,12.42,241,0.581,High,Not Recommended,High,Evacuate vulnerable population
+46,Alaknanda Dam,Himachal Pradesh,Narmada,Village_046,30.221506,76.363982,82.9,17973.8,18.86,767.1,1367.1,22,28.87,3.36,2.52,3.18,63,0.685,High,Not Recommended,High,Evacuate vulnerable population
+47,Mahanadi Dam,Karnataka,Mahanadi,Village_047,30.307829,84.206451,239.8,9779.9,18.06,753.7,1674.7,5,38.0,3.32,2.1,5.03,477,0.67,High,Not Recommended,High,Evacuate vulnerable population
+48,Kaveri Dam,Uttarakhand,Alaknanda,Village_048,16.244078,82.407547,263.7,2312.0,2.53,880.2,1284.0,17,23.47,2.57,0.92,7.09,306,0.558,High,Not Recommended,High,Evacuate vulnerable population
+49,Mahanadi Dam,Uttarakhand,Narmada,Village_049,17.014833,78.445011,301.3,2799.8,12.24,694.2,587.9,16,73.6,1.64,1.89,10.82,157,0.529,High,Not Recommended,High,Evacuate vulnerable population
+50,Mahanadi Dam,Andhra Pradesh,Alaknanda,Village_050,15.424351,77.131929,43.3,12884.6,12.65,264.4,2470.0,13,8.88,1.48,2.22,1.11,386,0.547,High,Not Recommended,High,Evacuate vulnerable population
+51,Mahanadi Dam,Himachal Pradesh,Alaknanda,Village_051,27.024089,86.227935,71.9,6289.3,3.58,1097.6,2731.8,17,15.76,2.4,1.91,2.29,442,0.624,High,Not Recommended,High,Evacuate vulnerable population
+52,Kaveri Dam,Odisha,Mahanadi,Village_052,31.828404,86.300209,341.9,7282.7,13.75,737.5,1012.7,16,23.99,2.15,0.9,7.4,240,0.543,High,Not Recommended,High,Evacuate vulnerable population
+53,Krishna Dam,Maharashtra,Mahanadi,Village_053,18.923477,78.209097,15.8,13250.4,11.53,411.2,2927.4,4,61.43,1.54,2.47,6.91,568,0.53,High,Not Recommended,High,Evacuate vulnerable population
+54,Kaveri Dam,Telangana,Tungabhadra,Village_054,24.089594,85.240387,168.3,16432.7,14.58,92.7,1236.8,5,68.34,2.56,2.08,9.13,158,0.55,High,Not Recommended,High,Evacuate vulnerable population
+55,Alaknanda Dam,Himachal Pradesh,Godavari,Village_055,21.791072,81.93166,31.9,12706.5,10.74,385.6,2852.5,5,58.78,2.29,2.01,8.12,228,0.552,High,Not Recommended,High,Evacuate vulnerable population
+56,Godavari Dam,Telangana,Tungabhadra,Village_056,24.283372,87.28784,233.4,14765.9,13.68,827.1,927.1,1,55.95,2.29,1.33,11.68,112,0.467,Medium,Not Recommended,Moderate,Monitor and prepare
+57,Kaveri Dam,Andhra Pradesh,Mahanadi,Village_057,26.390889,87.879015,348.8,17563.1,15.53,88.3,2919.5,28,48.67,3.65,1.53,8.84,707,0.828,Critical,Not Recommended,Immediate,Immediate evacuation
+58,Krishna Dam,Uttarakhand,Tungabhadra,Village_058,24.21509,81.399588,170.2,4436.2,7.84,115.1,2574.5,28,33.61,1.76,2.03,4.6,653,0.652,High,Not Recommended,High,Evacuate vulnerable population
+59,Tungabhadra Dam,Telangana,Kaveri,Village_059,18.199376,79.27628,139.7,9739.5,14.89,1108.8,2993.4,7,57.94,1.83,2.42,6.65,546,0.614,High,Not Recommended,High,Evacuate vulnerable population
+60,Narmada Dam,Karnataka,Kaveri,Village_060,18.995713,73.355068,236.7,12432.3,2.92,763.6,2485.5,18,59.9,2.14,0.92,18.08,368,0.544,High,Not Recommended,High,Evacuate vulnerable population
+61,Alaknanda Dam,Karnataka,Tungabhadra,Village_061,28.994049,79.017005,240.7,1270.2,11.06,1089.4,942.3,23,27.98,2.24,0.82,9.48,148,0.514,High,Not Recommended,High,Evacuate vulnerable population
+62,Godavari Dam,Himachal Pradesh,Alaknanda,Village_062,30.893195,76.845645,215.2,17345.4,15.1,798.3,1808.2,15,73.26,3.02,2.19,9.29,338,0.672,High,Not Recommended,High,Evacuate vulnerable population
+63,Kaveri Dam,Andhra Pradesh,Godavari,Village_063,22.62577,75.456926,211.8,11940.4,14.94,1176.3,2781.4,2,37.45,2.94,1.28,8.13,723,0.607,High,Not Recommended,High,Evacuate vulnerable population
+64,Mahanadi Dam,Karnataka,Tungabhadra,Village_064,18.183038,85.371955,47.4,15678.7,2.96,615.6,879.7,18,3.91,1.49,1.69,0.64,170,0.45,Medium,Not Recommended,Moderate,Monitor and prepare
+65,Narmada Dam,Himachal Pradesh,Alaknanda,Village_065,27.2921,83.317279,349.1,1329.7,7.96,316.0,175.0,3,7.97,2.31,1.72,1.29,26,0.55,High,Not Recommended,High,Evacuate vulnerable population
+66,Kaveri Dam,Odisha,Narmada,Village_066,23.348781,87.514084,228.5,11903.4,3.31,334.8,815.6,8,18.87,1.88,1.43,3.67,167,0.488,Medium,Not Recommended,Moderate,Monitor and prepare
+67,Godavari Dam,Andhra Pradesh,Godavari,Village_067,20.754112,79.597136,93.8,10226.3,18.65,480.3,2099.7,27,33.42,2.22,1.48,6.27,106,0.579,High,Not Recommended,High,Evacuate vulnerable population
+68,Narmada Dam,Uttarakhand,Narmada,Village_068,26.575262,77.355056,320.2,17048.9,15.37,264.5,1354.8,26,74.16,2.45,2.64,7.8,56,0.73,Critical,Not Recommended,Immediate,Immediate evacuation
+69,Kaveri Dam,Odisha,Narmada,Village_069,28.382187,75.427574,71.3,10389.8,15.19,546.6,1120.3,24,26.57,2.92,2.62,2.82,149,0.653,High,Not Recommended,High,Evacuate vulnerable population
+70,Godavari Dam,Uttarakhand,Tungabhadra,Village_070,25.117029,75.037076,129.3,2574.6,19.65,1021.3,419.3,29,53.46,3.05,1.72,8.63,39,0.585,High,Not Recommended,High,Evacuate vulnerable population
+71,Alaknanda Dam,Andhra Pradesh,Godavari,Village_071,23.363119,84.642309,193.9,10429.0,18.5,325.8,2374.6,2,2.45,2.14,2.11,0.32,271,0.609,High,Not Recommended,High,Evacuate vulnerable population
+72,Mahanadi Dam,Andhra Pradesh,Tungabhadra,Village_072,25.372936,77.344444,138.6,2743.0,17.08,613.7,858.0,15,39.79,2.01,1.96,5.64,253,0.517,High,Not Recommended,High,Evacuate vulnerable population
+73,Krishna Dam,Maharashtra,Alaknanda,Village_073,27.402889,81.629243,184.2,12327.9,8.34,389.9,2083.3,7,57.35,3.28,1.48,10.76,617,0.607,High,Not Recommended,High,Evacuate vulnerable population
+74,Alaknanda Dam,Maharashtra,Alaknanda,Village_074,15.080213,82.6049,171.8,13912.3,10.88,844.3,1640.6,26,46.55,2.25,1.97,6.56,74,0.623,High,Not Recommended,High,Evacuate vulnerable population
+75,Tungabhadra Dam,Andhra Pradesh,Kaveri,Village_075,17.90668,84.859012,104.6,6755.6,2.91,323.3,2547.6,17,56.08,2.1,2.2,7.08,562,0.613,High,Not Recommended,High,Evacuate vulnerable population
+76,Narmada Dam,Odisha,Narmada,Village_076,28.759396,83.688745,251.5,6975.0,15.67,158.4,463.9,9,50.41,2.33,1.55,9.03,21,0.507,High,Not Recommended,High,Evacuate vulnerable population
+77,Godavari Dam,Odisha,Narmada,Village_077,29.973918,86.857688,50.9,8907.6,11.34,848.5,762.8,28,43.76,1.93,2.06,5.9,199,0.52,High,Not Recommended,High,Evacuate vulnerable population
+78,Godavari Dam,Andhra Pradesh,Krishna,Village_078,29.818395,77.27039,70.7,7244.4,11.02,100.6,972.5,22,79.99,2.5,2.21,10.05,88,0.556,High,Not Recommended,High,Evacuate vulnerable population
+79,Alaknanda Dam,Andhra Pradesh,Godavari,Village_079,25.973183,78.62578,289.5,5398.6,19.97,1011.8,2937.4,18,16.83,2.06,1.04,4.5,193,0.637,High,Not Recommended,High,Evacuate vulnerable population
+80,Narmada Dam,Uttarakhand,Narmada,Village_080,19.046528,80.24917,266.7,9145.3,11.46,1094.9,1213.7,2,65.25,2.77,1.94,9.34,237,0.584,High,Not Recommended,High,Evacuate vulnerable population
+81,Mahanadi Dam,Odisha,Kaveri,Village_081,30.425407,80.516291,108.5,5797.7,19.45,635.4,2131.1,22,93.5,2.09,2.2,11.81,203,0.595,High,Not Recommended,High,Evacuate vulnerable population
+82,Tungabhadra Dam,Maharashtra,Mahanadi,Village_082,24.985804,75.683786,301.7,7966.0,3.84,662.3,2304.4,28,35.38,3.06,1.2,8.19,167,0.714,Critical,Not Recommended,Immediate,Immediate evacuation
+83,Mahanadi Dam,Uttarakhand,Krishna,Village_083,16.995896,82.733336,263.0,14138.9,17.31,481.8,2821.4,12,87.84,2.97,2.11,11.56,174,0.716,Critical,Not Recommended,Immediate,Immediate evacuation
+84,Godavari Dam,Andhra Pradesh,Alaknanda,Village_084,23.39529,73.604546,321.7,6404.1,3.65,654.6,2251.6,17,66.39,2.23,1.98,9.31,294,0.677,High,Not Recommended,High,Evacuate vulnerable population
+85,Narmada Dam,Maharashtra,Mahanadi,Village_085,27.531444,73.75188,110.0,13796.6,17.61,927.1,1140.7,9,70.1,2.51,2.13,9.14,75,0.534,High,Not Recommended,High,Evacuate vulnerable population
+86,Godavari Dam,Andhra Pradesh,Tungabhadra,Village_086,21.925742,87.898758,71.3,9592.3,12.45,493.3,265.0,4,57.82,1.56,2.26,7.11,28,0.406,Medium,Not Recommended,Moderate,Monitor and prepare
+87,Mahanadi Dam,Andhra Pradesh,Mahanadi,Village_087,23.306606,78.778463,92.9,5062.8,3.66,173.1,2283.1,12,75.6,1.87,1.96,10.71,526,0.532,High,Not Recommended,High,Evacuate vulnerable population
+88,Alaknanda Dam,Telangana,Tungabhadra,Village_088,20.485742,77.522785,290.2,15368.0,4.92,549.7,1312.9,8,68.46,3.09,1.13,16.83,329,0.559,High,Not Recommended,High,Evacuate vulnerable population
+89,Alaknanda Dam,Maharashtra,Narmada,Village_089,27.885523,85.775992,300.6,11117.9,10.86,1120.3,2011.0,10,25.36,2.82,1.13,6.23,51,0.621,High,Not Recommended,High,Evacuate vulnerable population
+90,Godavari Dam,Himachal Pradesh,Godavari,Village_090,19.010128,86.727307,46.3,12606.9,15.5,1003.8,1104.3,4,29.76,3.2,1.52,5.44,110,0.504,High,Not Recommended,High,Evacuate vulnerable population
+91,Mahanadi Dam,Karnataka,Narmada,Village_091,31.253823,78.757402,215.2,8389.9,9.89,152.1,2291.1,23,40.93,2.77,1.4,8.12,356,0.653,High,Not Recommended,High,Evacuate vulnerable population
+92,Godavari Dam,Odisha,Narmada,Village_092,30.737206,86.597683,338.0,5236.1,17.59,263.2,522.2,7,96.77,2.74,1.45,18.54,116,0.53,High,Not Recommended,High,Evacuate vulnerable population
+93,Mahanadi Dam,Odisha,Mahanadi,Village_093,15.22448,73.503279,254.9,7053.5,15.79,827.6,347.6,26,86.04,1.9,1.25,19.12,55,0.476,Medium,Not Recommended,Moderate,Monitor and prepare
+94,Kaveri Dam,Himachal Pradesh,Narmada,Village_094,16.666214,74.922275,34.6,1945.2,7.67,1167.1,2379.0,16,40.52,2.17,1.05,10.72,633,0.481,Medium,Not Recommended,Moderate,Monitor and prepare
+95,Mahanadi Dam,Telangana,Kaveri,Village_095,16.313149,81.574313,216.2,15232.2,19.61,306.2,1384.7,16,15.79,3.63,1.45,3.02,331,0.665,High,Not Recommended,High,Evacuate vulnerable population
+96,Godavari Dam,Odisha,Mahanadi,Village_096,29.345612,74.320918,341.4,10883.4,12.06,981.0,1194.5,19,29.43,3.74,1.91,4.28,303,0.756,Critical,Not Recommended,Immediate,Immediate evacuation
+97,Krishna Dam,Andhra Pradesh,Narmada,Village_097,28.377502,82.468818,324.9,2900.7,11.59,659.7,1125.7,23,91.43,2.06,1.43,17.76,276,0.563,High,Not Recommended,High,Evacuate vulnerable population
+98,Mahanadi Dam,Telangana,Krishna,Village_098,17.723175,87.365895,220.2,14849.0,13.82,1022.0,1688.2,16,95.91,2.57,1.2,22.2,215,0.527,High,Not Recommended,High,Evacuate vulnerable population
+99,Krishna Dam,Andhra Pradesh,Godavari,Village_099,25.450059,84.493423,313.4,7003.6,12.93,957.2,1817.3,14,66.33,2.02,1.25,14.74,203,0.556,High,Not Recommended,High,Evacuate vulnerable population
+100,Narmada Dam,Telangana,Tungabhadra,Village_100,14.597864,77.822863,82.9,15899.1,8.16,89.7,1988.4,9,36.7,2.05,2.56,3.98,119,0.581,High,Not Recommended,High,Evacuate vulnerable population
+101,Alaknanda Dam,Maharashtra,Mahanadi,Village_101,19.52176,77.923824,327.3,6752.6,8.23,1010.6,2275.8,29,15.3,3.01,2.36,1.8,315,0.828,Critical,Not Recommended,Immediate,Immediate evacuation
+102,Krishna Dam,Odisha,Mahanadi,Village_102,31.593435,80.814222,116.7,16686.9,6.34,181.1,1125.5,1,33.09,2.46,2.43,3.78,131,0.544,High,Not Recommended,High,Evacuate vulnerable population
+103,Tungabhadra Dam,Uttarakhand,Alaknanda,Village_103,19.962877,80.385168,327.3,4552.7,7.85,1127.5,323.6,11,21.76,2.89,1.93,3.13,14,0.625,High,Not Recommended,High,Evacuate vulnerable population
+104,Narmada Dam,Maharashtra,Tungabhadra,Village_104,18.357939,74.601156,160.1,410.1,16.45,166.5,1086.8,5,84.07,1.71,1.15,20.31,39,0.376,Medium,Not Recommended,Moderate,Monitor and prepare
+105,Alaknanda Dam,Karnataka,Narmada,Village_105,28.407626,81.707006,123.5,9597.7,2.63,79.6,1777.0,12,99.13,1.16,1.6,17.21,273,0.423,Medium,Not Recommended,Moderate,Monitor and prepare
+106,Godavari Dam,Karnataka,Krishna,Village_106,22.030599,88.62259,230.1,15077.4,12.79,235.5,1879.9,9,34.26,3.75,1.91,4.98,388,0.706,Critical,Not Recommended,Immediate,Immediate evacuation
+107,Godavari Dam,Uttarakhand,Kaveri,Village_107,18.872022,76.724305,228.8,4185.8,10.06,734.2,2634.2,5,69.62,1.52,0.93,20.8,352,0.452,Medium,Not Recommended,Moderate,Monitor and prepare
+108,Godavari Dam,Himachal Pradesh,Godavari,Village_108,21.771433,77.134985,237.1,7009.0,15.81,591.5,2555.5,25,83.55,3.4,1.76,13.19,499,0.736,Critical,Not Recommended,Immediate,Immediate evacuation
+109,Kaveri Dam,Karnataka,Narmada,Village_109,31.211587,80.330517,214.9,2560.8,6.21,237.7,1534.0,20,2.66,1.46,1.87,0.4,430,0.573,High,Not Recommended,High,Evacuate vulnerable population
+110,Mahanadi Dam,Himachal Pradesh,Tungabhadra,Village_110,18.861485,88.390602,172.1,2331.4,14.76,1004.0,220.7,27,45.12,2.53,0.77,16.28,42,0.456,Medium,Not Recommended,Moderate,Monitor and prepare
+111,Godavari Dam,Andhra Pradesh,Alaknanda,Village_111,27.281809,81.428099,322.6,4350.0,17.3,630.0,1625.4,13,84.3,3.44,1.61,14.54,138,0.673,High,Not Recommended,High,Evacuate vulnerable population
+112,Tungabhadra Dam,Karnataka,Godavari,Village_112,25.641412,76.95282,246.0,540.5,19.54,276.8,2636.7,11,53.7,2.53,2.11,7.07,209,0.681,High,Not Recommended,High,Evacuate vulnerable population
+113,Mahanadi Dam,Maharashtra,Tungabhadra,Village_113,25.200079,77.846677,157.5,1210.5,13.34,129.9,411.2,16,1.3,2.49,2.34,0.2,43,0.585,High,Not Recommended,High,Evacuate vulnerable population
+114,Godavari Dam,Himachal Pradesh,Alaknanda,Village_114,14.569108,79.744052,251.3,11260.4,14.49,582.6,1474.5,5,97.63,3.69,1.21,22.41,307,0.57,High,Not Recommended,High,Evacuate vulnerable population
+115,Krishna Dam,Himachal Pradesh,Kaveri,Village_115,18.638441,79.393851,332.2,11318.0,2.16,539.9,2384.9,19,86.63,2.32,1.88,12.8,352,0.683,High,Not Recommended,High,Evacuate vulnerable population
+116,Kaveri Dam,Maharashtra,Narmada,Village_116,24.209706,79.993475,33.8,13757.0,5.23,347.0,1565.1,5,63.04,2.82,1.28,13.68,440,0.454,Medium,Not Recommended,Moderate,Monitor and prepare
+117,Tungabhadra Dam,Telangana,Kaveri,Village_117,20.634703,81.183317,148.7,2754.9,11.21,939.1,2826.3,1,39.72,2.84,1.78,6.2,564,0.614,High,Not Recommended,High,Evacuate vulnerable population
+118,Kaveri Dam,Andhra Pradesh,Narmada,Village_118,14.750703,85.078824,66.9,14654.3,18.81,652.0,2727.5,4,73.0,2.08,2.41,8.41,462,0.57,High,Not Recommended,High,Evacuate vulnerable population
+119,Mahanadi Dam,Uttarakhand,Godavari,Village_119,31.964324,78.213032,328.1,3847.3,16.32,1142.5,2904.9,9,29.32,2.46,1.5,5.43,552,0.679,High,Not Recommended,High,Evacuate vulnerable population
+120,Alaknanda Dam,Andhra Pradesh,Krishna,Village_120,25.136857,83.390398,248.1,12534.5,11.72,519.0,2056.0,24,62.62,2.46,1.99,8.74,162,0.678,High,Not Recommended,High,Evacuate vulnerable population
+121,Krishna Dam,Telangana,Krishna,Village_121,29.820648,77.86198,248.5,17518.9,4.27,559.1,578.5,4,74.28,3.46,2.6,7.94,153,0.652,High,Not Recommended,High,Evacuate vulnerable population
+122,Alaknanda Dam,Odisha,Alaknanda,Village_122,16.881238,81.368204,210.0,14199.3,12.25,665.5,260.1,20,60.81,2.99,1.51,11.19,42,0.553,High,Not Recommended,High,Evacuate vulnerable population
+123,Mahanadi Dam,Telangana,Tungabhadra,Village_123,30.834723,88.064035,38.1,8053.7,3.78,430.4,81.1,11,1.49,1.01,1.7,0.24,22,0.351,Medium,Not Recommended,Moderate,Monitor and prepare
+124,Narmada Dam,Andhra Pradesh,Alaknanda,Village_124,14.353352,77.940004,332.2,7365.3,11.75,396.0,1702.1,26,1.44,2.22,2.49,0.2,144,0.751,Critical,Not Recommended,Immediate,Immediate evacuation
+125,Narmada Dam,Odisha,Narmada,Village_125,31.864471,78.64038,312.1,12046.6,5.34,448.7,2644.7,18,32.23,1.99,1.46,6.13,602,0.652,High,Not Recommended,High,Evacuate vulnerable population
+126,Tungabhadra Dam,Telangana,Godavari,Village_126,20.028089,73.543899,300.0,9309.7,18.86,798.9,2692.6,4,75.09,3.46,1.35,15.45,84,0.665,High,Not Recommended,High,Evacuate vulnerable population
+127,Alaknanda Dam,Andhra Pradesh,Krishna,Village_127,31.974858,74.387531,98.1,15234.7,6.08,696.7,1477.6,25,68.46,2.66,2.08,9.14,58,0.608,High,Not Recommended,High,Evacuate vulnerable population
+128,Kaveri Dam,Karnataka,Mahanadi,Village_128,26.688278,87.44675,128.6,16088.0,11.96,473.0,2976.0,12,93.08,1.92,2.68,9.65,606,0.641,High,Not Recommended,High,Evacuate vulnerable population
+129,Tungabhadra Dam,Uttarakhand,Godavari,Village_129,24.795689,76.838986,171.2,10130.3,17.73,328.1,2012.6,11,72.86,1.88,0.95,21.3,506,0.442,Medium,Not Recommended,Moderate,Monitor and prepare
+130,Alaknanda Dam,Odisha,Kaveri,Village_130,27.609054,80.673544,345.4,15657.3,13.49,230.9,2640.4,13,82.89,3.26,2.0,11.51,246,0.759,Critical,Not Recommended,Immediate,Immediate evacuation
+131,Godavari Dam,Telangana,Krishna,Village_131,23.581253,83.872414,77.4,3304.4,14.52,352.6,827.7,7,98.27,2.75,1.62,16.85,180,0.452,Medium,Not Recommended,Moderate,Monitor and prepare
+132,Tungabhadra Dam,Odisha,Krishna,Village_132,27.686835,84.192904,177.2,3162.6,15.59,413.1,1443.3,29,38.82,2.01,1.45,7.44,364,0.568,High,Not Recommended,High,Evacuate vulnerable population
+133,Godavari Dam,Odisha,Tungabhadra,Village_133,24.247743,73.534378,276.1,673.6,17.78,1154.1,1417.0,20,69.45,2.85,1.01,19.1,329,0.567,High,Not Recommended,High,Evacuate vulnerable population
+134,Godavari Dam,Himachal Pradesh,Tungabhadra,Village_134,27.942906,75.208042,278.6,7451.8,11.88,273.0,2094.0,24,63.06,2.41,0.79,22.17,513,0.559,High,Not Recommended,High,Evacuate vulnerable population
+135,Kaveri Dam,Uttarakhand,Tungabhadra,Village_135,25.828155,87.258918,208.2,7125.1,16.79,1054.0,2036.6,25,2.84,2.77,1.03,0.77,385,0.642,High,Not Recommended,High,Evacuate vulnerable population
+136,Krishna Dam,Telangana,Alaknanda,Village_136,15.934139,76.92709,179.8,10935.0,14.46,755.6,2873.8,21,44.72,2.55,2.01,6.18,299,0.696,High,Not Recommended,High,Evacuate vulnerable population
+137,Krishna Dam,Himachal Pradesh,Alaknanda,Village_137,30.594098,86.846279,241.9,7125.0,7.09,461.0,94.9,8,59.66,1.66,2.46,6.74,6,0.507,High,Not Recommended,High,Evacuate vulnerable population
+138,Godavari Dam,Odisha,Godavari,Village_138,26.614937,88.547042,113.8,15044.3,5.33,1187.9,174.9,23,5.19,1.64,1.28,1.13,29,0.44,Medium,Not Recommended,Moderate,Monitor and prepare
+139,Kaveri Dam,Himachal Pradesh,Krishna,Village_139,31.103198,82.312805,76.0,3211.7,18.17,868.4,2358.2,6,38.3,2.25,1.63,6.53,378,0.524,High,Not Recommended,High,Evacuate vulnerable population
+140,Godavari Dam,Andhra Pradesh,Godavari,Village_140,29.813583,86.677462,110.7,17103.9,19.07,101.6,1532.7,2,94.78,2.43,1.14,23.09,250,0.407,Medium,Not Recommended,Moderate,Monitor and prepare
+141,Kaveri Dam,Andhra Pradesh,Alaknanda,Village_141,23.351293,75.262314,242.8,6608.0,3.74,290.5,1661.8,9,71.16,2.63,2.27,8.71,370,0.637,High,Not Recommended,High,Evacuate vulnerable population
+142,Alaknanda Dam,Himachal Pradesh,Godavari,Village_142,23.596057,73.939903,114.2,4298.7,4.27,94.4,909.0,23,56.53,2.01,1.05,14.96,108,0.441,Medium,Not Recommended,Moderate,Monitor and prepare
+143,Kaveri Dam,Karnataka,Tungabhadra,Village_143,14.41143,77.022001,92.7,14781.0,2.82,76.5,431.8,28,79.35,2.58,2.57,8.58,107,0.595,High,Not Recommended,High,Evacuate vulnerable population
+144,Narmada Dam,Odisha,Tungabhadra,Village_144,27.73438,75.638389,69.7,8633.1,14.77,277.2,258.4,4,87.01,2.58,2.49,9.71,9,0.484,Medium,Not Recommended,Moderate,Monitor and prepare
+145,Alaknanda Dam,Karnataka,Alaknanda,Village_145,22.311788,80.644893,294.8,13209.7,12.97,464.5,798.3,23,52.18,3.81,1.94,7.47,185,0.726,Critical,Not Recommended,Immediate,Immediate evacuation
+146,Kaveri Dam,Uttarakhand,Tungabhadra,Village_146,27.099193,76.351067,77.7,7323.9,6.23,717.3,383.9,16,76.43,1.19,0.96,22.12,10,0.287,Low,Recommended,Low,Monitor and prepare
+147,Narmada Dam,Uttarakhand,Krishna,Village_147,27.176612,78.719642,215.8,13604.3,13.99,1001.3,1767.7,21,12.9,2.67,2.63,1.36,417,0.725,Critical,Not Recommended,Immediate,Immediate evacuation
+148,Godavari Dam,Karnataka,Narmada,Village_148,14.653582,83.666146,292.0,7364.9,13.02,720.2,548.5,5,84.7,2.29,2.19,10.74,95,0.552,High,Not Recommended,High,Evacuate vulnerable population
+149,Alaknanda Dam,Andhra Pradesh,Tungabhadra,Village_149,23.531684,77.937157,232.5,11520.5,3.28,956.6,618.4,5,47.95,2.79,2.23,5.97,54,0.584,High,Not Recommended,High,Evacuate vulnerable population
+150,Tungabhadra Dam,Andhra Pradesh,Kaveri,Village_150,22.027305,88.525391,228.8,8900.5,17.59,83.0,2057.2,8,99.78,2.12,2.4,11.55,136,0.612,High,Not Recommended,High,Evacuate vulnerable population
+151,Mahanadi Dam,Uttarakhand,Krishna,Village_151,31.42223,81.765351,291.1,7147.7,12.95,851.8,2727.2,17,16.96,3.56,2.23,2.11,573,0.822,Critical,Not Recommended,Immediate,Immediate evacuation
+152,Godavari Dam,Odisha,Godavari,Village_152,15.307926,74.346527,70.7,16231.7,9.65,140.8,146.4,29,79.28,1.71,2.62,8.41,20,0.518,High,Not Recommended,High,Evacuate vulnerable population
+153,Krishna Dam,Himachal Pradesh,Tungabhadra,Village_153,15.487706,87.247293,344.0,15999.2,18.63,257.8,207.3,17,29.99,4.31,2.62,3.18,6,0.795,Critical,Not Recommended,Immediate,Immediate evacuation
+154,Krishna Dam,Odisha,Godavari,Village_154,15.494573,75.568329,54.8,16652.5,17.54,311.0,133.9,8,65.66,3.39,1.34,13.61,5,0.446,Medium,Not Recommended,Moderate,Monitor and prepare
+155,Kaveri Dam,Maharashtra,Kaveri,Village_155,17.97196,82.133701,256.4,9592.1,7.32,690.8,1591.8,4,47.35,3.02,1.4,9.39,39,0.584,High,Not Recommended,High,Evacuate vulnerable population
+156,Tungabhadra Dam,Telangana,Krishna,Village_156,15.471734,88.997616,269.4,13240.4,9.49,559.1,2781.2,1,10.68,2.16,1.33,2.23,369,0.597,High,Not Recommended,High,Evacuate vulnerable population
+157,Krishna Dam,Telangana,Mahanadi,Village_157,21.137451,77.285268,266.8,7640.3,12.9,974.0,127.9,11,51.9,2.53,1.22,11.82,15,0.484,Medium,Not Recommended,Moderate,Monitor and prepare
+158,Godavari Dam,Uttarakhand,Krishna,Village_158,23.557592,78.316977,191.8,3192.3,17.95,450.9,1664.4,26,68.02,2.47,2.32,8.14,117,0.668,High,Not Recommended,High,Evacuate vulnerable population
+159,Mahanadi Dam,Uttarakhand,Narmada,Village_159,22.741664,80.006709,327.3,6672.3,9.4,671.1,1632.3,23,37.65,2.37,0.77,13.58,450,0.577,High,Not Recommended,High,Evacuate vulnerable population
+160,Mahanadi Dam,Telangana,Godavari,Village_160,29.935921,85.898174,52.8,6430.3,9.16,412.4,1504.9,7,57.24,2.79,2.22,7.16,445,0.553,High,Not Recommended,High,Evacuate vulnerable population
+161,Narmada Dam,Maharashtra,Kaveri,Village_161,28.007804,85.423963,74.8,10960.7,6.96,329.3,1367.6,24,65.3,1.42,1.37,13.24,199,0.438,Medium,Not Recommended,Moderate,Monitor and prepare
+162,Godavari Dam,Andhra Pradesh,Alaknanda,Village_162,14.657698,75.145195,56.6,15813.8,9.22,555.9,2009.0,26,95.75,1.92,1.95,13.64,48,0.544,High,Not Recommended,High,Evacuate vulnerable population
+163,Kaveri Dam,Maharashtra,Narmada,Village_163,28.184805,86.744683,154.9,17618.3,7.05,320.6,2805.1,7,2.82,3.37,1.8,0.44,232,0.694,High,Not Recommended,High,Evacuate vulnerable population
+164,Tungabhadra Dam,Andhra Pradesh,Alaknanda,Village_164,30.666081,88.577123,339.3,4153.4,2.07,937.2,205.2,15,52.3,2.18,2.21,6.57,6,0.597,High,Not Recommended,High,Evacuate vulnerable population
+165,Mahanadi Dam,Maharashtra,Alaknanda,Village_165,28.556406,82.207323,258.5,12888.0,13.15,1107.2,1674.4,16,36.44,2.48,1.11,9.12,422,0.573,High,Not Recommended,High,Evacuate vulnerable population
+166,Krishna Dam,Telangana,Kaveri,Village_166,20.047992,85.86643,123.9,3149.6,10.92,1065.5,1344.9,1,18.3,1.62,1.62,3.14,75,0.443,Medium,Not Recommended,Moderate,Monitor and prepare
+167,Mahanadi Dam,Maharashtra,Godavari,Village_167,24.843996,86.296817,303.1,3817.7,10.24,487.5,616.3,26,46.69,1.76,1.33,9.75,34,0.537,High,Not Recommended,High,Evacuate vulnerable population
+168,Tungabhadra Dam,Karnataka,Alaknanda,Village_168,19.916392,76.133945,63.8,17305.0,12.26,200.3,1989.6,10,39.8,3.34,1.56,7.09,534,0.583,High,Not Recommended,High,Evacuate vulnerable population
+169,Alaknanda Dam,Karnataka,Krishna,Village_169,23.97213,84.185577,306.7,1398.0,8.47,358.7,367.2,7,64.41,1.61,1.42,12.6,19,0.447,Medium,Not Recommended,Moderate,Monitor and prepare
+170,Godavari Dam,Himachal Pradesh,Alaknanda,Village_170,29.920557,86.191628,197.6,2987.0,19.46,176.3,823.6,9,32.42,2.99,0.82,10.98,200,0.488,Medium,Not Recommended,Moderate,Monitor and prepare
+171,Godavari Dam,Odisha,Mahanadi,Village_171,14.364431,83.95094,129.8,11729.9,19.74,171.4,1258.7,18,62.32,2.18,1.92,9.02,365,0.542,High,Not Recommended,High,Evacuate vulnerable population
+172,Krishna Dam,Odisha,Alaknanda,Village_172,20.7089,74.745614,244.5,2200.2,19.61,1038.8,2999.2,24,19.21,1.72,1.46,3.65,351,0.651,High,Not Recommended,High,Evacuate vulnerable population
+173,Narmada Dam,Andhra Pradesh,Krishna,Village_173,28.772932,86.836099,342.2,15881.8,9.63,463.3,2892.0,15,29.0,3.33,1.12,7.19,516,0.732,Critical,Not Recommended,Immediate,Immediate evacuation
+174,Krishna Dam,Karnataka,Krishna,Village_174,17.529786,82.863502,68.2,11223.2,9.05,1121.3,807.5,9,77.37,2.03,1.48,14.52,99,0.401,Medium,Not Recommended,Moderate,Monitor and prepare
+175,Godavari Dam,Himachal Pradesh,Godavari,Village_175,21.785051,80.198487,114.3,9491.4,7.38,799.2,2530.7,18,50.13,1.38,1.68,8.29,617,0.528,High,Not Recommended,High,Evacuate vulnerable population
+176,Mahanadi Dam,Himachal Pradesh,Tungabhadra,Village_176,30.719345,74.304376,310.2,7681.2,8.45,480.7,2740.5,28,13.84,2.47,1.65,2.33,239,0.75,Critical,Not Recommended,Immediate,Immediate evacuation
+177,Godavari Dam,Karnataka,Narmada,Village_177,22.198514,83.997333,307.3,11492.7,6.98,515.3,2128.3,8,55.57,3.36,2.08,7.42,205,0.726,Critical,Not Recommended,Immediate,Immediate evacuation
+178,Narmada Dam,Telangana,Godavari,Village_178,27.553934,88.113006,246.6,11616.0,13.87,830.4,2767.3,7,88.23,1.92,1.61,15.22,587,0.568,High,Not Recommended,High,Evacuate vulnerable population
+179,Godavari Dam,Uttarakhand,Alaknanda,Village_179,14.805268,75.80743,339.8,9348.8,15.89,640.6,1546.8,19,97.61,2.73,1.26,21.52,188,0.599,High,Not Recommended,High,Evacuate vulnerable population
+180,Kaveri Dam,Himachal Pradesh,Alaknanda,Village_180,23.82239,83.606567,65.5,16514.2,8.9,519.4,676.4,6,16.79,2.58,2.19,2.13,44,0.513,High,Not Recommended,High,Evacuate vulnerable population
+181,Mahanadi Dam,Karnataka,Kaveri,Village_181,19.347997,85.081581,76.7,5884.9,12.21,688.7,1797.3,7,6.98,2.13,1.28,1.52,403,0.483,Medium,Not Recommended,Moderate,Monitor and prepare
+182,Narmada Dam,Andhra Pradesh,Alaknanda,Village_182,27.773911,73.819553,109.0,9037.8,2.82,101.3,643.8,7,2.48,2.63,2.61,0.26,35,0.574,High,Not Recommended,High,Evacuate vulnerable population
+183,Narmada Dam,Karnataka,Narmada,Village_183,24.745606,82.627569,50.1,6340.8,2.02,908.3,185.2,29,53.98,0.96,1.87,8.02,46,0.406,Medium,Not Recommended,Moderate,Monitor and prepare
+184,Godavari Dam,Uttarakhand,Krishna,Village_184,14.702704,82.367226,281.7,2469.0,10.97,489.5,1342.2,4,50.09,2.1,0.67,20.77,85,0.428,Medium,Not Recommended,Moderate,Monitor and prepare
+185,Tungabhadra Dam,Himachal Pradesh,Kaveri,Village_185,27.214537,85.849811,347.2,7356.3,4.99,888.9,123.1,10,31.38,3.06,2.4,3.63,17,0.664,High,Not Recommended,High,Evacuate vulnerable population
+186,Kaveri Dam,Odisha,Alaknanda,Village_186,22.834854,83.614815,48.6,7738.7,12.91,252.8,1542.1,28,95.17,2.5,0.98,26.97,335,0.451,Medium,Not Recommended,Moderate,Monitor and prepare
+187,Kaveri Dam,Andhra Pradesh,Mahanadi,Village_187,28.615224,85.241275,16.1,5588.5,9.72,903.8,2594.5,5,70.01,2.21,1.01,19.26,716,0.418,Medium,Not Recommended,Moderate,Monitor and prepare
+188,Kaveri Dam,Andhra Pradesh,Mahanadi,Village_188,18.157363,79.011044,97.9,7581.2,12.54,737.8,739.3,10,83.9,1.68,2.49,9.36,186,0.48,Medium,Not Recommended,Moderate,Monitor and prepare
+189,Godavari Dam,Uttarakhand,Alaknanda,Village_189,29.727734,74.165225,347.2,4620.4,7.29,129.9,875.0,11,95.81,2.26,1.79,14.87,27,0.568,High,Not Recommended,High,Evacuate vulnerable population
+190,Mahanadi Dam,Karnataka,Tungabhadra,Village_190,23.523585,88.684532,233.5,8774.5,19.26,486.2,2992.9,8,4.34,3.42,1.23,0.98,590,0.701,Critical,Not Recommended,Immediate,Immediate evacuation
+191,Alaknanda Dam,Himachal Pradesh,Mahanadi,Village_191,19.624069,86.997145,300.7,2048.1,3.96,974.1,2738.9,11,33.29,1.74,2.08,4.45,624,0.661,High,Not Recommended,High,Evacuate vulnerable population
+192,Godavari Dam,Karnataka,Alaknanda,Village_192,20.987792,76.973402,85.2,11823.2,15.58,1115.8,1960.7,12,60.85,1.63,2.08,8.13,348,0.513,High,Not Recommended,High,Evacuate vulnerable population
+193,Kaveri Dam,Andhra Pradesh,Kaveri,Village_193,16.69716,79.122987,52.1,7201.2,3.07,986.2,1638.3,24,92.43,0.87,1.18,21.76,316,0.362,Medium,Not Recommended,Moderate,Monitor and prepare
+194,Tungabhadra Dam,Uttarakhand,Krishna,Village_194,30.610742,74.545342,23.3,2441.9,3.25,484.7,2351.2,23,46.21,1.04,1.3,9.87,78,0.441,Medium,Not Recommended,Moderate,Monitor and prepare
+195,Kaveri Dam,Odisha,Godavari,Village_195,22.663822,86.225675,335.0,12257.3,15.62,748.6,2012.5,26,76.62,4.0,1.86,11.44,328,0.809,Critical,Not Recommended,Immediate,Immediate evacuation
+196,Narmada Dam,Karnataka,Kaveri,Village_196,22.396358,86.580201,176.8,1608.5,17.08,718.9,706.4,2,25.96,3.1,0.92,7.84,114,0.475,Medium,Not Recommended,Moderate,Monitor and prepare
+197,Godavari Dam,Maharashtra,Mahanadi,Village_197,26.145769,88.505705,37.2,3628.4,3.11,639.3,1760.7,27,95.18,1.17,1.01,26.18,263,0.366,Medium,Not Recommended,Moderate,Monitor and prepare
+198,Tungabhadra Dam,Odisha,Kaveri,Village_198,25.148358,81.910451,81.9,2647.4,15.34,74.1,2264.6,5,9.06,1.8,0.9,2.8,357,0.447,Medium,Not Recommended,Moderate,Monitor and prepare
+199,Alaknanda Dam,Uttarakhand,Kaveri,Village_199,21.472067,82.809268,86.8,3563.8,6.48,754.3,1648.1,17,1.38,1.94,1.62,0.24,187,0.529,High,Not Recommended,High,Evacuate vulnerable population
+200,Mahanadi Dam,Telangana,Kaveri,Village_200,30.384321,83.561185,23.8,5022.2,9.43,1154.6,534.2,26,72.02,2.57,2.01,9.95,136,0.518,High,Not Recommended,High,Evacuate vulnerable population
+201,Alaknanda Dam,Maharashtra,Narmada,Village_201,29.286741,85.834135,104.2,2631.9,7.21,170.2,717.7,2,79.64,1.58,1.28,17.28,74,0.333,Medium,Not Recommended,Moderate,Monitor and prepare
+202,Kaveri Dam,Uttarakhand,Narmada,Village_202,18.909813,84.408841,291.2,14018.0,15.07,92.0,423.2,13,81.52,2.64,2.04,11.1,68,0.586,High,Not Recommended,High,Evacuate vulnerable population
+203,Tungabhadra Dam,Maharashtra,Mahanadi,Village_203,27.096468,85.058885,24.6,2049.1,8.99,134.0,540.2,6,30.61,2.16,0.62,13.71,139,0.309,Medium,Not Recommended,Moderate,Monitor and prepare
+204,Narmada Dam,Andhra Pradesh,Alaknanda,Village_204,16.197605,86.864825,77.9,17480.6,7.75,946.3,2582.2,15,34.82,1.84,2.28,4.24,229,0.593,High,Not Recommended,High,Evacuate vulnerable population
+205,Alaknanda Dam,Karnataka,Godavari,Village_205,17.415406,73.156311,28.0,8888.8,4.36,765.2,493.5,28,31.32,1.24,1.28,6.8,134,0.39,Medium,Not Recommended,Moderate,Monitor and prepare
+206,Mahanadi Dam,Andhra Pradesh,Alaknanda,Village_206,23.897628,80.812654,316.6,6927.4,13.89,779.5,1446.2,10,23.94,3.12,1.01,6.58,122,0.611,High,Not Recommended,High,Evacuate vulnerable population
+207,Krishna Dam,Maharashtra,Mahanadi,Village_207,22.455404,82.839742,296.2,15730.2,10.9,546.6,1053.4,22,92.79,3.67,1.94,13.29,210,0.708,Critical,Not Recommended,Immediate,Immediate evacuation
+208,Kaveri Dam,Himachal Pradesh,Narmada,Village_208,27.745068,87.59993,79.0,6291.7,15.91,1077.2,2284.6,25,90.56,2.18,2.3,10.94,323,0.616,High,Not Recommended,High,Evacuate vulnerable population
+209,Krishna Dam,Telangana,Alaknanda,Village_209,23.049624,76.327782,282.3,10109.2,14.09,387.4,88.7,3,19.46,2.31,0.99,5.46,5,0.45,Medium,Not Recommended,Moderate,Monitor and prepare
+210,Krishna Dam,Odisha,Godavari,Village_210,15.077408,73.095868,305.9,9751.5,3.82,115.8,952.1,24,82.79,2.11,1.63,14.11,269,0.58,High,Not Recommended,High,Evacuate vulnerable population
+211,Narmada Dam,Karnataka,Tungabhadra,Village_211,14.712644,81.1162,216.3,14752.6,18.71,1091.1,639.8,23,38.25,3.34,1.93,5.51,144,0.658,High,Not Recommended,High,Evacuate vulnerable population
+212,Mahanadi Dam,Uttarakhand,Krishna,Village_212,17.792079,85.504681,215.0,4923.5,14.96,1077.6,252.9,14,47.19,3.34,1.13,11.6,44,0.529,High,Not Recommended,High,Evacuate vulnerable population
+213,Tungabhadra Dam,Karnataka,Mahanadi,Village_213,14.966865,83.085833,192.6,16494.7,2.27,867.4,1708.1,26,48.54,2.21,1.87,7.21,490,0.623,High,Not Recommended,High,Evacuate vulnerable population
+214,Krishna Dam,Karnataka,Kaveri,Village_214,30.446876,81.188024,89.1,2828.1,4.28,680.0,2670.1,8,20.85,2.04,1.57,3.69,106,0.543,High,Not Recommended,High,Evacuate vulnerable population
+215,Tungabhadra Dam,Telangana,Krishna,Village_215,15.637741,76.521655,44.7,6074.4,9.61,332.9,2779.5,17,16.53,1.64,1.75,2.62,385,0.549,High,Not Recommended,High,Evacuate vulnerable population
+216,Kaveri Dam,Himachal Pradesh,Kaveri,Village_216,20.303351,77.182891,165.0,10470.4,14.52,869.4,496.0,7,91.15,1.95,1.86,13.61,32,0.445,Medium,Not Recommended,Moderate,Monitor and prepare
+217,Kaveri Dam,Maharashtra,Tungabhadra,Village_217,25.074828,86.022721,155.6,8427.0,19.87,438.4,817.9,9,48.96,3.3,1.4,9.71,191,0.538,High,Not Recommended,High,Evacuate vulnerable population
+218,Godavari Dam,Uttarakhand,Narmada,Village_218,16.770273,87.237074,163.4,8462.0,14.72,171.3,2055.7,11,31.34,2.21,1.96,4.44,612,0.592,High,Not Recommended,High,Evacuate vulnerable population
+219,Kaveri Dam,Andhra Pradesh,Narmada,Village_219,14.93742,82.160675,40.2,1397.1,19.58,244.3,1305.6,2,67.92,2.92,1.52,12.41,74,0.462,Medium,Not Recommended,Moderate,Monitor and prepare
+220,Krishna Dam,Karnataka,Godavari,Village_220,15.945384,77.724575,108.9,9920.9,15.96,1198.4,243.0,28,50.09,2.49,2.51,5.54,65,0.592,High,Not Recommended,High,Evacuate vulnerable population
+221,Kaveri Dam,Himachal Pradesh,Kaveri,Village_221,17.080734,78.025844,83.4,7447.4,2.42,75.1,1045.4,20,72.1,2.6,1.4,14.31,165,0.492,Medium,Not Recommended,Moderate,Monitor and prepare
+222,Kaveri Dam,Himachal Pradesh,Alaknanda,Village_222,26.896252,77.319806,310.6,14497.5,6.5,1147.7,312.0,8,41.61,3.62,1.6,7.22,83,0.62,High,Not Recommended,High,Evacuate vulnerable population
+223,Tungabhadra Dam,Karnataka,Godavari,Village_223,17.553184,85.076957,265.5,11216.8,13.23,778.4,2731.7,5,49.24,2.92,1.73,7.91,291,0.67,High,Not Recommended,High,Evacuate vulnerable population
+224,Godavari Dam,Andhra Pradesh,Tungabhadra,Village_224,30.179307,74.860953,240.0,13700.8,19.72,892.9,2499.8,3,82.78,2.97,1.79,12.85,346,0.632,High,Not Recommended,High,Evacuate vulnerable population
+225,Krishna Dam,Karnataka,Mahanadi,Village_225,20.457104,88.169907,95.2,8658.6,5.69,74.8,1496.4,25,19.66,2.64,2.27,2.41,219,0.642,High,Not Recommended,High,Evacuate vulnerable population
+226,Mahanadi Dam,Uttarakhand,Tungabhadra,Village_226,29.534902,87.137162,70.4,9705.2,14.45,1102.8,401.6,9,20.42,3.03,2.62,2.17,93,0.574,High,Not Recommended,High,Evacuate vulnerable population
+227,Tungabhadra Dam,Karnataka,Tungabhadra,Village_227,30.057351,85.205287,136.2,6647.0,10.21,458.6,462.5,15,29.23,1.98,2.22,3.66,18,0.519,High,Not Recommended,High,Evacuate vulnerable population
+228,Narmada Dam,Odisha,Mahanadi,Village_228,18.61616,78.574786,260.3,15485.1,10.61,1009.2,593.9,15,23.58,2.36,1.26,5.2,102,0.531,High,Not Recommended,High,Evacuate vulnerable population
+229,Mahanadi Dam,Maharashtra,Krishna,Village_229,24.663626,88.990345,202.9,15945.7,9.0,565.0,2234.2,23,83.43,3.38,1.5,15.45,569,0.671,High,Not Recommended,High,Evacuate vulnerable population
+230,Kaveri Dam,Uttarakhand,Tungabhadra,Village_230,17.263385,85.166671,199.5,13057.9,12.24,276.5,441.2,26,50.92,1.85,1.46,9.69,81,0.5,Medium,Not Recommended,Moderate,Monitor and prepare
+231,Mahanadi Dam,Andhra Pradesh,Kaveri,Village_231,29.036457,80.366986,256.2,4165.8,18.6,938.9,543.4,8,49.92,2.13,0.9,15.41,134,0.427,Medium,Not Recommended,Moderate,Monitor and prepare
+232,Narmada Dam,Odisha,Tungabhadra,Village_232,30.344307,84.117305,37.1,6072.9,17.14,767.8,2076.6,10,24.63,2.85,1.21,5.65,534,0.522,High,Not Recommended,High,Evacuate vulnerable population
+233,Kaveri Dam,Uttarakhand,Alaknanda,Village_233,29.319552,82.728078,77.9,10603.4,17.4,996.2,918.9,22,21.11,2.4,2.17,2.7,223,0.57,High,Not Recommended,High,Evacuate vulnerable population
+234,Tungabhadra Dam,Odisha,Kaveri,Village_234,25.483941,78.451285,221.4,13667.8,16.64,860.3,2380.4,26,75.39,2.49,2.0,10.47,98,0.687,High,Not Recommended,High,Evacuate vulnerable population
+235,Kaveri Dam,Uttarakhand,Mahanadi,Village_235,24.794311,78.585968,168.9,12156.1,3.02,297.0,1511.3,14,19.01,1.44,2.1,2.51,98,0.54,High,Not Recommended,High,Evacuate vulnerable population
+236,Tungabhadra Dam,Odisha,Krishna,Village_236,24.341668,86.338467,196.2,11429.1,11.87,198.3,387.4,2,40.01,3.14,1.37,8.11,87,0.501,High,Not Recommended,High,Evacuate vulnerable population
+237,Tungabhadra Dam,Odisha,Tungabhadra,Village_237,19.164968,88.787755,19.3,9379.1,10.55,94.1,2397.2,14,14.4,2.52,2.62,1.53,276,0.636,High,Not Recommended,High,Evacuate vulnerable population
+238,Godavari Dam,Telangana,Kaveri,Village_238,26.212317,86.594977,178.1,10493.3,15.08,763.9,1378.5,1,42.91,2.08,1.36,8.76,218,0.463,Medium,Not Recommended,Moderate,Monitor and prepare
+239,Kaveri Dam,Maharashtra,Alaknanda,Village_239,24.679853,79.315196,186.1,11669.1,2.08,982.4,1088.9,11,45.36,1.5,0.87,14.48,277,0.392,Medium,Not Recommended,Moderate,Monitor and prepare
+240,Krishna Dam,Uttarakhand,Krishna,Village_240,18.538336,85.408678,241.9,2078.0,19.98,1033.0,968.4,11,99.28,2.0,2.17,12.71,153,0.544,High,Not Recommended,High,Evacuate vulnerable population
+241,Tungabhadra Dam,Karnataka,Kaveri,Village_241,19.512387,81.430935,217.8,7186.7,10.96,126.8,744.0,27,13.0,2.84,1.9,1.9,70,0.652,High,Not Recommended,High,Evacuate vulnerable population
+242,Tungabhadra Dam,Uttarakhand,Krishna,Village_242,15.750244,81.52142,94.5,14651.7,7.27,285.2,386.8,20,38.63,2.8,1.19,9.02,60,0.48,Medium,Not Recommended,Moderate,Monitor and prepare
+243,Krishna Dam,Andhra Pradesh,Tungabhadra,Village_243,25.590052,82.697662,284.0,15854.5,5.9,254.5,2470.6,20,18.01,3.16,2.56,1.95,326,0.813,Critical,Not Recommended,Immediate,Immediate evacuation
+244,Krishna Dam,Himachal Pradesh,Krishna,Village_244,27.80049,78.696788,208.9,17075.9,17.37,1190.0,1064.8,24,35.05,2.26,1.41,6.9,68,0.562,High,Not Recommended,High,Evacuate vulnerable population
+245,Mahanadi Dam,Maharashtra,Godavari,Village_245,23.519362,88.583072,214.6,6606.8,13.9,814.3,795.8,23,11.1,2.9,1.46,2.11,81,0.611,High,Not Recommended,High,Evacuate vulnerable population
+246,Narmada Dam,Uttarakhand,Godavari,Village_246,27.205048,75.023322,128.9,8272.3,15.42,485.9,705.3,24,90.8,2.45,1.33,18.96,162,0.478,Medium,Not Recommended,Moderate,Monitor and prepare
+247,Kaveri Dam,Maharashtra,Tungabhadra,Village_247,19.990746,80.910759,127.6,1581.9,19.47,890.7,201.6,12,21.44,1.65,2.15,2.77,5,0.467,Medium,Not Recommended,Moderate,Monitor and prepare
+248,Mahanadi Dam,Odisha,Krishna,Village_248,24.194967,80.839937,279.9,16174.5,14.41,382.7,898.6,7,75.42,3.0,2.65,7.91,159,0.663,High,Not Recommended,High,Evacuate vulnerable population
+249,Alaknanda Dam,Uttarakhand,Alaknanda,Village_249,28.282171,81.553938,38.9,16346.3,6.84,868.6,2142.5,10,73.43,2.47,1.92,10.62,101,0.534,High,Not Recommended,High,Evacuate vulnerable population
+250,Kaveri Dam,Andhra Pradesh,Alaknanda,Village_250,29.697747,87.653935,339.6,3318.1,12.04,53.5,124.5,16,77.86,2.84,2.07,10.45,27,0.62,High,Not Recommended,High,Evacuate vulnerable population
+251,Alaknanda Dam,Himachal Pradesh,Tungabhadra,Village_251,28.686625,81.669608,111.6,3840.9,3.21,722.2,1979.3,18,28.67,1.38,1.24,6.42,559,0.473,Medium,Not Recommended,Moderate,Monitor and prepare
+252,Godavari Dam,Telangana,Kaveri,Village_252,31.491358,88.60279,80.2,1576.4,17.05,116.6,1174.9,24,17.09,2.48,1.82,2.61,213,0.571,High,Not Recommended,High,Evacuate vulnerable population
+253,Narmada Dam,Himachal Pradesh,Tungabhadra,Village_253,15.749916,76.779241,245.5,6943.3,13.53,397.3,506.2,19,72.9,2.51,1.86,10.89,106,0.569,High,Not Recommended,High,Evacuate vulnerable population
+254,Alaknanda Dam,Karnataka,Mahanadi,Village_254,19.442486,78.23092,265.6,17576.2,15.07,614.2,439.6,2,5.66,3.84,2.44,0.64,48,0.684,High,Not Recommended,High,Evacuate vulnerable population
+255,Mahanadi Dam,Odisha,Krishna,Village_255,19.407879,86.060585,298.3,1284.3,12.74,1073.7,510.6,10,82.36,1.86,0.82,27.9,105,0.385,Medium,Not Recommended,Moderate,Monitor and prepare
+256,Godavari Dam,Uttarakhand,Krishna,Village_256,23.738108,87.022259,124.2,16664.3,16.42,225.7,1727.6,10,31.56,3.15,1.76,4.98,127,0.604,High,Not Recommended,High,Evacuate vulnerable population
+257,Tungabhadra Dam,Odisha,Kaveri,Village_257,26.318034,86.441111,159.4,15817.9,19.44,248.4,2081.1,21,41.6,2.67,2.64,4.38,158,0.707,Critical,Not Recommended,Immediate,Immediate evacuation
+258,Kaveri Dam,Odisha,Krishna,Village_258,21.56038,74.266175,287.1,5804.7,7.65,727.1,2025.8,28,54.03,3.23,2.44,6.15,234,0.802,Critical,Not Recommended,Immediate,Immediate evacuation
+259,Kaveri Dam,Odisha,Mahanadi,Village_259,29.513765,73.68152,147.8,17186.4,18.46,652.8,2958.3,1,94.44,3.47,1.96,13.38,395,0.654,High,Not Recommended,High,Evacuate vulnerable population
+260,Kaveri Dam,Karnataka,Narmada,Village_260,18.297436,76.501713,289.6,10444.1,9.3,566.0,458.9,23,51.11,2.58,2.2,6.45,81,0.644,High,Not Recommended,High,Evacuate vulnerable population
+261,Tungabhadra Dam,Himachal Pradesh,Krishna,Village_261,20.088005,79.516161,215.4,9456.5,13.11,442.9,256.3,5,75.63,2.46,2.25,9.34,28,0.526,High,Not Recommended,High,Evacuate vulnerable population
+262,Tungabhadra Dam,Uttarakhand,Alaknanda,Village_262,23.047417,86.970107,349.9,9841.5,17.95,557.4,2003.2,21,76.58,3.03,1.62,13.13,266,0.708,Critical,Not Recommended,Immediate,Immediate evacuation
+263,Narmada Dam,Himachal Pradesh,Narmada,Village_263,31.815055,74.485531,69.4,13843.8,3.82,647.4,1032.9,14,56.74,2.72,1.98,7.96,90,0.536,High,Not Recommended,High,Evacuate vulnerable population
+264,Mahanadi Dam,Telangana,Godavari,Village_264,26.104686,80.871384,306.9,16551.5,11.64,686.2,890.9,5,65.66,3.54,2.29,7.96,243,0.679,High,Not Recommended,High,Evacuate vulnerable population
+265,Alaknanda Dam,Andhra Pradesh,Kaveri,Village_265,22.523892,79.98547,128.5,12338.8,14.08,198.3,2388.1,1,46.16,2.58,1.01,12.7,426,0.489,Medium,Not Recommended,Moderate,Monitor and prepare
+266,Alaknanda Dam,Himachal Pradesh,Alaknanda,Village_266,29.487372,77.87954,29.7,1482.9,6.93,426.1,228.7,14,38.69,2.48,1.45,7.41,31,0.426,Medium,Not Recommended,Moderate,Monitor and prepare
+267,Kaveri Dam,Telangana,Kaveri,Village_267,28.049176,77.164698,126.0,9954.9,5.01,497.9,397.7,17,49.48,2.44,2.45,5.61,46,0.561,High,Not Recommended,High,Evacuate vulnerable population
+268,Narmada Dam,Himachal Pradesh,Kaveri,Village_268,27.187061,87.69238,190.9,2269.2,15.31,652.4,2767.2,18,46.06,2.33,0.8,15.99,636,0.55,High,Not Recommended,High,Evacuate vulnerable population
+269,Alaknanda Dam,Himachal Pradesh,Mahanadi,Village_269,23.073348,87.65863,153.0,10842.0,6.3,441.4,685.8,12,43.02,2.04,0.91,13.13,189,0.406,Medium,Not Recommended,Moderate,Monitor and prepare
+270,Mahanadi Dam,Andhra Pradesh,Godavari,Village_270,14.353945,84.69636,169.2,6541.9,10.1,273.9,2943.6,20,66.07,2.97,2.07,8.87,873,0.716,Critical,Not Recommended,Immediate,Immediate evacuation
+271,Mahanadi Dam,Maharashtra,Mahanadi,Village_271,28.617927,87.613414,273.0,8099.6,3.25,1014.0,1325.0,7,52.92,2.92,1.44,10.21,128,0.581,High,Not Recommended,High,Evacuate vulnerable population
+272,Narmada Dam,Uttarakhand,Narmada,Village_272,23.203795,81.691508,228.1,12417.4,9.91,706.2,480.8,12,2.15,2.18,1.04,0.57,97,0.488,Medium,Not Recommended,Moderate,Monitor and prepare
+273,Godavari Dam,Himachal Pradesh,Mahanadi,Village_273,24.364114,87.227662,152.4,5669.1,13.78,1025.5,207.0,8,49.58,2.12,2.18,6.32,50,0.488,Medium,Not Recommended,Moderate,Monitor and prepare
+274,Godavari Dam,Uttarakhand,Godavari,Village_274,26.000215,77.51102,204.9,5869.3,13.29,992.7,1089.2,10,57.39,1.6,2.04,7.82,35,0.51,High,Not Recommended,High,Evacuate vulnerable population
+275,Narmada Dam,Karnataka,Narmada,Village_275,19.858619,85.982138,64.7,14464.6,16.96,1195.6,2546.9,16,69.36,3.2,2.77,6.96,66,0.71,Critical,Not Recommended,Immediate,Immediate evacuation
+276,Alaknanda Dam,Uttarakhand,Krishna,Village_276,17.382813,82.169272,187.8,14248.6,10.07,884.9,1581.4,1,85.46,2.61,1.56,15.22,200,0.508,High,Not Recommended,High,Evacuate vulnerable population
+277,Narmada Dam,Telangana,Narmada,Village_277,15.298752,84.711054,87.3,7133.4,10.67,434.7,1292.6,16,1.88,1.57,1.12,0.47,285,0.446,Medium,Not Recommended,Moderate,Monitor and prepare
+278,Mahanadi Dam,Karnataka,Godavari,Village_278,14.412095,88.667374,324.2,10163.3,10.25,214.0,1584.6,25,99.64,2.86,1.49,18.58,124,0.65,High,Not Recommended,High,Evacuate vulnerable population
+279,Kaveri Dam,Telangana,Tungabhadra,Village_279,31.371866,87.57678,22.8,8413.8,7.02,701.5,2290.8,29,14.82,1.69,1.4,2.94,445,0.533,High,Not Recommended,High,Evacuate vulnerable population
+280,Mahanadi Dam,Telangana,Kaveri,Village_280,28.595947,73.545838,321.1,14357.0,3.42,924.9,92.8,1,32.31,3.13,1.99,4.51,10,0.593,High,Not Recommended,High,Evacuate vulnerable population
+281,Alaknanda Dam,Odisha,Alaknanda,Village_281,19.755261,75.947692,144.3,11447.0,9.34,1003.7,2280.7,21,28.14,3.26,2.22,3.52,439,0.724,Critical,Not Recommended,Immediate,Immediate evacuation
+282,Kaveri Dam,Maharashtra,Godavari,Village_282,28.049536,81.33686,92.6,10462.3,15.16,266.2,1129.5,18,11.05,1.7,1.57,1.96,197,0.484,Medium,Not Recommended,Moderate,Monitor and prepare
+283,Tungabhadra Dam,Himachal Pradesh,Narmada,Village_283,19.011888,87.081857,215.0,15751.7,18.76,809.2,2299.3,17,44.18,3.71,1.88,6.53,211,0.738,Critical,Not Recommended,Immediate,Immediate evacuation
+284,Narmada Dam,Himachal Pradesh,Godavari,Village_284,30.485592,80.14135,161.8,4798.8,12.33,139.7,975.4,12,29.06,2.44,1.26,6.41,276,0.499,Medium,Not Recommended,Moderate,Monitor and prepare
+285,Narmada Dam,Andhra Pradesh,Kaveri,Village_285,28.238413,80.127858,336.1,15531.4,9.97,800.2,2706.0,11,39.6,2.22,1.78,6.18,106,0.68,High,Not Recommended,High,Evacuate vulnerable population
+286,Alaknanda Dam,Maharashtra,Tungabhadra,Village_286,20.066263,83.796029,47.1,1387.6,10.85,569.6,2038.6,1,22.97,1.16,1.83,3.49,48,0.427,Medium,Not Recommended,Moderate,Monitor and prepare
+287,Narmada Dam,Uttarakhand,Godavari,Village_287,31.264394,82.938691,140.5,4263.1,2.34,597.8,728.7,17,14.95,2.34,1.8,2.31,45,0.541,High,Not Recommended,High,Evacuate vulnerable population
+288,Tungabhadra Dam,Andhra Pradesh,Alaknanda,Village_288,27.178811,82.339801,119.9,2510.0,19.85,241.4,639.7,2,98.2,1.44,1.62,16.84,180,0.352,Medium,Not Recommended,Moderate,Monitor and prepare
+289,Kaveri Dam,Karnataka,Krishna,Village_289,26.006293,77.187448,223.0,2432.2,9.15,951.6,2674.5,9,52.64,2.95,0.69,21.19,312,0.546,High,Not Recommended,High,Evacuate vulnerable population
+290,Godavari Dam,Maharashtra,Krishna,Village_290,19.227419,73.30724,21.5,2674.0,11.37,675.1,346.0,15,17.46,2.62,1.47,3.3,46,0.456,Medium,Not Recommended,Moderate,Monitor and prepare
+291,Krishna Dam,Maharashtra,Mahanadi,Village_291,22.434083,82.713984,65.8,8552.5,12.8,483.8,1612.9,19,67.25,2.86,0.87,21.47,87,0.466,Medium,Not Recommended,Moderate,Monitor and prepare
+292,Godavari Dam,Maharashtra,Narmada,Village_292,17.189002,85.348879,184.2,13804.7,10.61,311.1,1361.1,26,42.82,2.07,1.91,6.23,222,0.598,High,Not Recommended,High,Evacuate vulnerable population
+293,Tungabhadra Dam,Odisha,Mahanadi,Village_293,28.86057,76.021279,304.5,12934.5,19.89,1050.9,1013.9,20,6.69,3.09,2.45,0.76,207,0.74,Critical,Not Recommended,Immediate,Immediate evacuation
+294,Tungabhadra Dam,Andhra Pradesh,Mahanadi,Village_294,18.670212,85.84701,289.8,14245.8,6.24,641.9,2121.0,12,84.86,2.97,2.74,8.6,224,0.748,Critical,Not Recommended,Immediate,Immediate evacuation
+295,Mahanadi Dam,Maharashtra,Tungabhadra,Village_295,19.786572,79.353031,144.0,10657.4,18.7,607.1,2177.3,2,26.39,3.11,0.92,7.97,526,0.534,High,Not Recommended,High,Evacuate vulnerable population
+296,Narmada Dam,Uttarakhand,Mahanadi,Village_296,24.439177,75.828235,324.5,10173.6,2.66,702.7,733.8,26,20.47,2.6,1.53,3.72,42,0.645,High,Not Recommended,High,Evacuate vulnerable population
+297,Krishna Dam,Karnataka,Krishna,Village_297,30.022987,75.440857,115.9,14074.6,14.98,777.6,1608.3,9,69.94,2.92,1.0,19.43,232,0.473,Medium,Not Recommended,Moderate,Monitor and prepare
+298,Tungabhadra Dam,Himachal Pradesh,Tungabhadra,Village_298,18.107653,73.383407,225.8,12437.7,5.66,610.1,1597.2,7,57.16,3.32,1.88,8.45,465,0.64,High,Not Recommended,High,Evacuate vulnerable population
+299,Godavari Dam,Andhra Pradesh,Mahanadi,Village_299,16.597127,84.924774,264.1,10335.5,6.27,191.4,312.3,24,75.08,1.98,2.06,10.12,37,0.565,High,Not Recommended,High,Evacuate vulnerable population
+300,Kaveri Dam,Andhra Pradesh,Mahanadi,Village_300,19.664297,88.449422,15.8,12630.5,6.57,683.0,2949.9,8,91.13,1.61,2.2,11.51,500,0.515,High,Not Recommended,High,Evacuate vulnerable population
+301,Tungabhadra Dam,Andhra Pradesh,Narmada,Village_301,29.33752,80.433988,232.6,12130.7,16.47,731.4,1849.7,18,0.81,3.59,1.04,0.22,328,0.679,High,Not Recommended,High,Evacuate vulnerable population
+302,Narmada Dam,Karnataka,Kaveri,Village_302,27.742124,75.615202,259.8,7368.9,12.82,1135.0,1271.8,23,33.25,2.24,1.03,8.97,300,0.555,High,Not Recommended,High,Evacuate vulnerable population
+303,Alaknanda Dam,Uttarakhand,Tungabhadra,Village_303,16.991962,85.139129,310.2,13496.8,6.54,900.5,2536.1,17,56.3,3.7,2.43,6.44,431,0.83,Critical,Not Recommended,Immediate,Immediate evacuation
+304,Mahanadi Dam,Maharashtra,Tungabhadra,Village_304,28.093567,83.757232,270.6,9914.9,3.25,325.5,677.7,1,96.41,1.99,1.61,16.63,60,0.454,Medium,Not Recommended,Moderate,Monitor and prepare
+305,Mahanadi Dam,Karnataka,Tungabhadra,Village_305,15.341523,86.333778,27.0,9502.1,10.96,357.0,295.5,1,83.75,2.11,1.23,18.91,46,0.304,Medium,Not Recommended,Moderate,Monitor and prepare
+306,Krishna Dam,Telangana,Narmada,Village_306,19.904854,73.02151,305.3,8656.3,10.57,1034.6,223.4,5,30.72,3.6,2.12,4.03,51,0.65,High,Not Recommended,High,Evacuate vulnerable population
+307,Alaknanda Dam,Andhra Pradesh,Kaveri,Village_307,29.319848,78.216811,255.5,10093.5,12.49,465.0,678.2,6,38.73,3.41,2.28,4.72,118,0.651,High,Not Recommended,High,Evacuate vulnerable population
+308,Alaknanda Dam,Odisha,Mahanadi,Village_308,24.470023,78.748685,266.2,16944.6,7.46,760.0,1403.2,8,14.83,2.21,2.3,1.79,57,0.626,High,Not Recommended,High,Evacuate vulnerable population
+309,Godavari Dam,Himachal Pradesh,Krishna,Village_309,22.117798,79.853014,250.2,12662.2,16.33,891.9,2059.7,24,40.45,2.12,1.54,7.3,400,0.628,High,Not Recommended,High,Evacuate vulnerable population
+310,Alaknanda Dam,Telangana,Krishna,Village_310,23.871308,85.662205,117.6,12048.0,10.39,119.6,1252.4,18,44.24,2.81,2.28,5.39,176,0.618,High,Not Recommended,High,Evacuate vulnerable population
+311,Godavari Dam,Himachal Pradesh,Mahanadi,Village_311,23.226417,84.921771,299.1,13418.1,17.22,508.2,970.2,29,42.19,2.63,2.05,5.72,30,0.689,High,Not Recommended,High,Evacuate vulnerable population
+312,Tungabhadra Dam,Andhra Pradesh,Narmada,Village_312,17.429237,80.595166,204.0,13235.9,3.34,865.2,1672.3,9,92.65,1.53,1.83,14.06,496,0.495,Medium,Not Recommended,Moderate,Monitor and prepare
+313,Godavari Dam,Odisha,Tungabhadra,Village_313,15.370212,73.42132,65.4,4965.7,10.37,1151.1,311.1,8,91.68,1.55,1.97,12.93,92,0.379,Medium,Not Recommended,Moderate,Monitor and prepare
+314,Kaveri Dam,Karnataka,Narmada,Village_314,15.885165,88.787236,229.1,6088.8,8.55,196.4,256.5,29,34.23,1.45,2.13,4.46,43,0.551,High,Not Recommended,High,Evacuate vulnerable population
+315,Narmada Dam,Himachal Pradesh,Narmada,Village_315,16.037991,75.32751,45.9,13574.4,11.4,135.5,2264.3,11,17.26,3.15,2.13,2.25,53,0.637,High,Not Recommended,High,Evacuate vulnerable population
+316,Kaveri Dam,Andhra Pradesh,Tungabhadra,Village_316,30.937171,74.82424,71.3,1268.0,13.24,1187.3,1807.8,3,29.37,2.18,1.21,6.74,53,0.448,Medium,Not Recommended,Moderate,Monitor and prepare
+317,Kaveri Dam,Andhra Pradesh,Alaknanda,Village_317,29.523889,73.306228,225.1,4584.6,6.98,975.5,2251.3,28,48.26,2.89,1.7,7.89,428,0.704,Critical,Not Recommended,Immediate,Immediate evacuation
+318,Godavari Dam,Himachal Pradesh,Mahanadi,Village_318,17.632642,76.303488,72.1,16814.0,6.88,950.2,1463.4,25,98.89,2.12,1.14,24.1,299,0.441,Medium,Not Recommended,Moderate,Monitor and prepare
+319,Mahanadi Dam,Odisha,Godavari,Village_319,16.013041,76.270802,124.7,10873.6,19.21,56.3,245.4,15,55.14,1.84,1.05,14.59,13,0.374,Medium,Not Recommended,Moderate,Monitor and prepare
+320,Narmada Dam,Himachal Pradesh,Narmada,Village_320,31.756804,84.159391,224.3,7155.9,4.53,1062.7,1811.8,1,43.44,2.6,1.87,6.45,477,0.585,High,Not Recommended,High,Evacuate vulnerable population
+321,Godavari Dam,Karnataka,Mahanadi,Village_321,30.998327,81.761039,299.4,2261.4,14.75,1157.0,904.4,6,49.73,2.06,1.12,12.33,117,0.478,Medium,Not Recommended,Moderate,Monitor and prepare
+322,Mahanadi Dam,Andhra Pradesh,Krishna,Village_322,25.31366,83.760222,143.7,4956.9,11.68,371.3,2748.4,12,61.43,2.69,1.58,10.8,690,0.606,High,Not Recommended,High,Evacuate vulnerable population
+323,Kaveri Dam,Maharashtra,Narmada,Village_323,17.193817,85.618783,53.7,5716.5,15.46,868.3,1840.6,6,15.51,2.98,2.44,1.77,453,0.614,High,Not Recommended,High,Evacuate vulnerable population
+324,Tungabhadra Dam,Telangana,Krishna,Village_324,22.796747,78.5902,33.0,17561.8,5.8,947.1,293.7,2,86.21,1.39,2.18,10.98,51,0.354,Medium,Not Recommended,Moderate,Monitor and prepare
+325,Godavari Dam,Odisha,Godavari,Village_325,18.071381,88.184366,254.4,16562.5,3.49,336.4,2501.5,18,20.09,1.9,1.62,3.45,235,0.634,High,Not Recommended,High,Evacuate vulnerable population
+326,Godavari Dam,Telangana,Godavari,Village_326,20.539873,78.558188,167.6,10093.1,4.27,1048.0,1533.9,15,21.04,2.23,1.75,3.34,52,0.571,High,Not Recommended,High,Evacuate vulnerable population
+327,Tungabhadra Dam,Himachal Pradesh,Kaveri,Village_327,30.368709,86.900476,273.4,9658.0,10.11,1148.1,1177.0,14,60.25,3.17,1.6,10.46,280,0.626,High,Not Recommended,High,Evacuate vulnerable population
+328,Krishna Dam,Odisha,Tungabhadra,Village_328,18.388173,74.843431,232.4,2845.4,19.44,295.6,1222.3,1,0.86,2.6,1.22,0.2,198,0.533,High,Not Recommended,High,Evacuate vulnerable population
+329,Mahanadi Dam,Telangana,Alaknanda,Village_329,19.633342,86.351298,243.2,7543.7,7.49,941.4,567.3,28,96.18,2.29,2.01,13.29,110,0.59,High,Not Recommended,High,Evacuate vulnerable population
+330,Kaveri Dam,Karnataka,Godavari,Village_330,30.343224,83.162675,159.7,13378.9,12.8,895.8,706.5,17,13.9,1.94,2.04,1.89,158,0.539,High,Not Recommended,High,Evacuate vulnerable population
+331,Narmada Dam,Himachal Pradesh,Krishna,Village_331,20.967995,75.896309,246.4,1745.5,4.18,1199.0,437.6,19,92.94,1.78,1.83,14.11,107,0.503,High,Not Recommended,High,Evacuate vulnerable population
+332,Krishna Dam,Telangana,Krishna,Village_332,23.423203,84.682157,305.9,3415.0,10.34,112.8,2490.1,7,41.5,2.0,1.44,8.01,58,0.597,High,Not Recommended,High,Evacuate vulnerable population
+333,Mahanadi Dam,Himachal Pradesh,Godavari,Village_333,14.917958,80.32067,234.4,9915.3,11.31,468.5,186.2,3,19.21,2.47,2.44,2.19,15,0.561,High,Not Recommended,High,Evacuate vulnerable population
+334,Alaknanda Dam,Andhra Pradesh,Godavari,Village_334,20.775755,85.462527,311.7,10904.3,11.11,824.6,784.1,17,65.17,3.63,1.3,13.93,153,0.632,High,Not Recommended,High,Evacuate vulnerable population
+335,Krishna Dam,Odisha,Krishna,Village_335,26.440134,73.473226,179.0,15678.0,14.99,848.7,591.8,8,54.5,2.58,1.44,10.51,156,0.483,Medium,Not Recommended,Moderate,Monitor and prepare
+336,Narmada Dam,Odisha,Krishna,Village_336,28.15137,81.949951,283.6,5012.3,6.76,177.7,1196.3,10,48.57,2.99,2.34,5.77,52,0.674,High,Not Recommended,High,Evacuate vulnerable population
+337,Krishna Dam,Telangana,Mahanadi,Village_337,28.72803,78.936524,24.3,17931.4,5.79,1015.3,212.5,19,91.01,2.83,1.42,17.8,60,0.428,Medium,Not Recommended,Moderate,Monitor and prepare
+338,Godavari Dam,Uttarakhand,Kaveri,Village_338,18.183013,88.179402,337.0,9987.8,9.44,960.6,2457.1,1,0.67,2.41,2.38,0.2,264,0.71,Critical,Not Recommended,Immediate,Immediate evacuation
+339,Narmada Dam,Karnataka,Narmada,Village_339,20.323754,85.300677,94.5,6793.9,18.63,340.4,1542.3,13,71.39,1.54,0.82,24.18,65,0.35,Medium,Not Recommended,Moderate,Monitor and prepare
+340,Godavari Dam,Telangana,Krishna,Village_340,23.842366,75.922091,42.9,890.6,12.77,344.8,2745.1,9,32.82,1.62,0.63,14.47,560,0.398,Medium,Not Recommended,Moderate,Monitor and prepare
+341,Alaknanda Dam,Himachal Pradesh,Mahanadi,Village_341,28.421661,74.086907,16.0,1764.1,17.65,1159.5,1808.0,4,67.74,1.56,1.31,14.36,142,0.367,Medium,Not Recommended,Moderate,Monitor and prepare
+342,Tungabhadra Dam,Andhra Pradesh,Kaveri,Village_342,31.911499,73.872103,236.4,11492.8,6.75,218.7,899.5,14,22.46,1.88,2.18,2.86,267,0.573,High,Not Recommended,High,Evacuate vulnerable population
+343,Mahanadi Dam,Uttarakhand,Godavari,Village_343,27.723124,80.579318,249.6,15064.4,13.75,835.0,248.1,20,98.06,3.58,1.22,22.33,60,0.553,High,Not Recommended,High,Evacuate vulnerable population
+344,Godavari Dam,Himachal Pradesh,Krishna,Village_344,20.683687,76.272096,331.6,7446.0,2.12,624.8,2226.6,8,84.01,2.2,2.47,9.45,358,0.682,High,Not Recommended,High,Evacuate vulnerable population
+345,Tungabhadra Dam,Andhra Pradesh,Kaveri,Village_345,17.979123,79.805498,211.5,11698.2,19.12,376.7,2392.8,21,62.95,3.51,2.0,8.74,192,0.743,Critical,Not Recommended,Immediate,Immediate evacuation
+346,Tungabhadra Dam,Maharashtra,Godavari,Village_346,20.258707,80.517452,137.6,9066.2,9.43,514.3,237.4,22,70.43,1.51,2.37,8.25,19,0.496,Medium,Not Recommended,Moderate,Monitor and prepare
+347,Kaveri Dam,Himachal Pradesh,Alaknanda,Village_347,15.48435,83.731401,125.1,6657.6,19.16,1187.6,1448.5,22,47.51,1.68,1.45,9.1,403,0.494,Medium,Not Recommended,Moderate,Monitor and prepare
+348,Kaveri Dam,Uttarakhand,Narmada,Village_348,23.162753,80.365058,64.7,16017.5,14.64,528.4,2998.4,14,65.56,1.99,1.72,10.59,415,0.554,High,Not Recommended,High,Evacuate vulnerable population
+349,Alaknanda Dam,Odisha,Kaveri,Village_349,29.488763,81.536995,312.2,1363.4,18.6,522.8,1603.4,12,1.16,2.52,1.35,0.24,294,0.627,High,Not Recommended,High,Evacuate vulnerable population
+350,Krishna Dam,Himachal Pradesh,Tungabhadra,Village_350,14.581911,84.458395,134.2,7777.9,11.09,651.3,2763.7,27,87.4,2.95,2.32,10.46,571,0.727,Critical,Not Recommended,Immediate,Immediate evacuation
+351,Alaknanda Dam,Himachal Pradesh,Godavari,Village_351,24.942805,79.703178,33.1,8716.5,15.18,674.4,2600.1,15,62.6,2.1,1.79,9.71,657,0.54,High,Not Recommended,High,Evacuate vulnerable population
+352,Krishna Dam,Telangana,Krishna,Village_352,30.425946,79.560593,72.0,17564.6,2.03,526.0,2164.6,24,62.42,2.28,2.06,8.42,113,0.602,High,Not Recommended,High,Evacuate vulnerable population
+353,Krishna Dam,Himachal Pradesh,Krishna,Village_353,15.499098,73.807348,162.4,16097.2,2.42,830.5,1094.2,19,65.84,2.54,2.04,8.96,177,0.585,High,Not Recommended,High,Evacuate vulnerable population
+354,Mahanadi Dam,Telangana,Narmada,Village_354,22.67226,85.525741,151.8,8623.9,6.93,408.0,498.7,21,37.09,2.53,1.6,6.44,93,0.533,High,Not Recommended,High,Evacuate vulnerable population
+355,Kaveri Dam,Himachal Pradesh,Krishna,Village_355,15.68266,85.140516,193.9,5678.1,2.33,745.3,1358.7,19,3.56,2.78,0.96,1.03,379,0.576,High,Not Recommended,High,Evacuate vulnerable population
+356,Godavari Dam,Telangana,Tungabhadra,Village_356,26.656593,86.466791,202.9,2101.1,19.59,71.6,1820.1,7,71.24,1.85,1.86,10.64,76,0.53,High,Not Recommended,High,Evacuate vulnerable population
+357,Narmada Dam,Karnataka,Alaknanda,Village_357,23.275834,81.699554,173.0,4221.0,11.09,650.6,732.5,17,3.81,2.98,0.88,1.2,37,0.536,High,Not Recommended,High,Evacuate vulnerable population
+358,Mahanadi Dam,Telangana,Krishna,Village_358,28.944172,78.920509,257.1,1374.4,11.36,174.3,1671.6,6,45.79,2.84,0.94,13.53,262,0.536,High,Not Recommended,High,Evacuate vulnerable population
+359,Godavari Dam,Andhra Pradesh,Alaknanda,Village_359,22.789635,80.501881,168.2,8485.2,5.58,603.2,145.5,8,23.62,2.88,2.16,3.04,27,0.553,High,Not Recommended,High,Evacuate vulnerable population
+360,Alaknanda Dam,Andhra Pradesh,Mahanadi,Village_360,25.0285,84.714399,292.1,1323.1,15.11,466.3,1074.9,24,3.79,2.14,2.31,0.46,71,0.676,High,Not Recommended,High,Evacuate vulnerable population
+361,Krishna Dam,Andhra Pradesh,Kaveri,Village_361,16.181489,78.057525,111.7,13263.5,10.72,1113.6,2286.5,3,91.69,1.76,2.42,10.52,490,0.535,High,Not Recommended,High,Evacuate vulnerable population
+362,Kaveri Dam,Andhra Pradesh,Kaveri,Village_362,24.892467,78.739294,166.5,1424.3,10.51,838.1,2095.6,6,48.84,1.73,1.14,11.9,169,0.461,Medium,Not Recommended,Moderate,Monitor and prepare
+363,Narmada Dam,Himachal Pradesh,Tungabhadra,Village_363,15.357318,73.843482,20.4,13308.5,7.1,1046.7,1522.3,1,76.98,2.79,1.36,15.72,255,0.429,Medium,Not Recommended,Moderate,Monitor and prepare
+364,Narmada Dam,Odisha,Narmada,Village_364,25.770579,81.239186,150.9,12320.1,17.47,1148.1,2547.4,9,66.82,2.31,2.62,7.08,155,0.65,High,Not Recommended,High,Evacuate vulnerable population
+365,Tungabhadra Dam,Himachal Pradesh,Mahanadi,Village_365,29.680981,84.225864,166.6,6239.7,9.47,991.5,209.8,22,12.1,1.47,0.9,3.73,61,0.413,Medium,Not Recommended,Moderate,Monitor and prepare
+366,Kaveri Dam,Karnataka,Godavari,Village_366,18.688012,79.735006,145.1,12475.3,4.38,322.1,1883.1,4,86.55,1.72,1.06,22.68,59,0.392,Medium,Not Recommended,Moderate,Monitor and prepare
+367,Mahanadi Dam,Telangana,Mahanadi,Village_367,28.308436,86.5368,65.4,8817.1,5.1,668.2,2700.4,4,33.25,2.74,2.37,3.9,157,0.626,High,Not Recommended,High,Evacuate vulnerable population
+368,Krishna Dam,Karnataka,Alaknanda,Village_368,25.102822,79.296524,155.2,17310.9,6.02,851.0,1826.1,21,37.56,2.38,1.21,8.62,287,0.555,High,Not Recommended,High,Evacuate vulnerable population
+369,Mahanadi Dam,Maharashtra,Krishna,Village_369,20.49525,84.734066,133.3,3214.5,4.0,711.8,2975.6,11,70.39,1.83,1.4,13.97,321,0.527,High,Not Recommended,High,Evacuate vulnerable population
+370,Godavari Dam,Maharashtra,Krishna,Village_370,30.237352,74.451292,314.2,9139.7,6.81,146.5,2683.3,8,72.75,3.49,1.53,13.21,345,0.707,Critical,Not Recommended,Immediate,Immediate evacuation
+371,Tungabhadra Dam,Telangana,Mahanadi,Village_371,15.157597,81.079126,290.5,7893.6,9.43,861.1,1878.5,19,16.76,3.14,1.63,2.86,406,0.711,Critical,Not Recommended,Immediate,Immediate evacuation
+372,Mahanadi Dam,Uttarakhand,Godavari,Village_372,29.794139,82.430174,212.6,11112.3,7.91,524.1,1112.8,4,63.25,2.76,1.59,11.05,27,0.531,High,Not Recommended,High,Evacuate vulnerable population
+373,Mahanadi Dam,Uttarakhand,Kaveri,Village_373,18.072239,74.805241,84.1,16162.2,2.34,103.8,275.1,20,45.77,1.37,2.3,5.53,36,0.462,Medium,Not Recommended,Moderate,Monitor and prepare
+374,Kaveri Dam,Karnataka,Krishna,Village_374,27.292518,75.082931,212.2,5029.4,15.16,604.6,1260.3,2,72.04,2.09,1.55,12.91,288,0.476,Medium,Not Recommended,Moderate,Monitor and prepare
+375,Kaveri Dam,Maharashtra,Alaknanda,Village_375,30.645107,79.4166,31.8,1541.7,3.9,431.0,118.6,28,15.57,1.23,1.44,3.0,22,0.396,Medium,Not Recommended,Moderate,Monitor and prepare
+376,Kaveri Dam,Himachal Pradesh,Mahanadi,Village_376,24.631215,74.072039,320.5,10166.3,7.09,521.9,791.2,18,93.16,3.18,1.27,20.38,90,0.585,High,Not Recommended,High,Evacuate vulnerable population
+377,Narmada Dam,Telangana,Alaknanda,Village_377,25.253977,74.984858,100.0,12603.9,10.94,326.6,281.0,27,68.2,1.53,2.23,8.5,47,0.49,Medium,Not Recommended,Moderate,Monitor and prepare
+378,Godavari Dam,Odisha,Kaveri,Village_378,14.089943,88.912328,291.1,11020.1,11.56,763.8,2510.2,27,17.68,2.76,1.23,3.99,140,0.711,Critical,Not Recommended,Immediate,Immediate evacuation
+379,Narmada Dam,Uttarakhand,Mahanadi,Village_379,29.932714,74.269496,173.1,12481.9,16.8,1004.3,227.9,12,1.95,3.03,2.54,0.21,49,0.621,High,Not Recommended,High,Evacuate vulnerable population
+380,Krishna Dam,Maharashtra,Mahanadi,Village_380,30.719713,83.32998,97.1,1542.6,8.83,787.6,158.5,27,97.5,1.86,0.94,28.81,29,0.346,Medium,Not Recommended,Moderate,Monitor and prepare
+381,Godavari Dam,Odisha,Krishna,Village_381,18.714568,79.828212,156.7,8859.7,2.13,262.0,1707.2,15,40.06,2.46,2.54,4.38,265,0.645,High,Not Recommended,High,Evacuate vulnerable population
+382,Mahanadi Dam,Himachal Pradesh,Mahanadi,Village_382,21.985131,84.76551,349.4,4949.0,17.2,56.2,2771.8,6,51.61,2.17,1.2,11.95,641,0.608,High,Not Recommended,High,Evacuate vulnerable population
+383,Narmada Dam,Telangana,Godavari,Village_383,17.597748,88.351551,281.9,11281.1,9.22,133.8,2459.2,26,27.94,3.03,2.44,3.18,549,0.81,Critical,Not Recommended,Immediate,Immediate evacuation
+384,Narmada Dam,Odisha,Mahanadi,Village_384,21.635783,87.54819,295.2,17194.7,6.02,854.7,1766.4,25,86.02,3.15,1.96,12.19,338,0.722,Critical,Not Recommended,Immediate,Immediate evacuation
+385,Krishna Dam,Karnataka,Alaknanda,Village_385,21.286758,86.052441,185.4,6189.9,13.87,638.8,2820.4,27,74.71,3.31,1.93,10.75,519,0.748,Critical,Not Recommended,Immediate,Immediate evacuation
+386,Alaknanda Dam,Telangana,Mahanadi,Village_386,19.429801,79.362367,94.2,5106.7,13.34,948.3,2876.6,9,71.87,1.61,1.7,11.74,331,0.512,High,Not Recommended,High,Evacuate vulnerable population
+387,Alaknanda Dam,Telangana,Tungabhadra,Village_387,31.535098,77.938232,122.0,1590.8,17.97,394.1,1213.4,20,85.31,1.6,1.91,12.41,211,0.491,Medium,Not Recommended,Moderate,Monitor and prepare
+388,Mahanadi Dam,Andhra Pradesh,Narmada,Village_388,19.917525,81.207331,280.8,4912.8,10.19,1108.2,1092.8,6,64.4,2.89,1.45,12.34,252,0.561,High,Not Recommended,High,Evacuate vulnerable population
+389,Tungabhadra Dam,Himachal Pradesh,Godavari,Village_389,27.780287,88.106542,335.4,15279.1,11.91,632.1,1956.4,24,39.4,3.42,1.14,9.6,557,0.713,Critical,Not Recommended,Immediate,Immediate evacuation
+390,Godavari Dam,Uttarakhand,Alaknanda,Village_390,30.037782,83.083613,249.4,14839.5,5.05,851.1,814.9,5,83.34,1.84,1.57,14.75,60,0.458,Medium,Not Recommended,Moderate,Monitor and prepare
+391,Narmada Dam,Telangana,Mahanadi,Village_391,18.278559,74.704284,298.9,2624.9,2.37,969.6,2739.1,18,11.3,2.38,1.69,1.86,171,0.709,Critical,Not Recommended,Immediate,Immediate evacuation
+392,Kaveri Dam,Andhra Pradesh,Kaveri,Village_392,30.1108,81.028359,203.8,8084.1,12.99,816.7,691.0,13,58.74,2.53,1.99,8.2,68,0.56,High,Not Recommended,High,Evacuate vulnerable population
+393,Mahanadi Dam,Odisha,Kaveri,Village_393,20.409426,73.112158,71.6,13389.5,16.64,632.6,2817.8,19,11.31,2.0,2.42,1.3,216,0.647,High,Not Recommended,High,Evacuate vulnerable population
+394,Kaveri Dam,Telangana,Narmada,Village_394,26.867504,85.603222,198.3,13437.8,19.79,248.6,1078.9,2,30.31,2.26,2.22,3.79,303,0.551,High,Not Recommended,High,Evacuate vulnerable population
+395,Mahanadi Dam,Himachal Pradesh,Alaknanda,Village_395,31.788163,73.803916,215.3,17412.2,16.56,562.9,454.0,25,81.86,3.66,1.37,16.6,14,0.601,High,Not Recommended,High,Evacuate vulnerable population
+396,Tungabhadra Dam,Telangana,Tungabhadra,Village_396,26.890836,88.588676,59.9,11010.3,9.53,689.9,431.1,13,33.14,2.36,1.86,4.95,121,0.474,Medium,Not Recommended,Moderate,Monitor and prepare
+397,Alaknanda Dam,Maharashtra,Kaveri,Village_397,22.788007,88.104971,183.8,10282.1,14.94,1026.2,2626.7,24,41.02,2.87,2.18,5.23,365,0.733,Critical,Not Recommended,Immediate,Immediate evacuation
+398,Kaveri Dam,Odisha,Alaknanda,Village_398,16.395289,81.552062,119.0,9422.5,11.42,421.7,1554.3,12,66.72,1.99,1.45,12.78,343,0.472,Medium,Not Recommended,Moderate,Monitor and prepare
+399,Godavari Dam,Odisha,Godavari,Village_399,21.303537,85.929426,316.2,9428.4,5.34,1034.4,616.1,17,2.11,2.13,0.91,0.64,147,0.537,High,Not Recommended,High,Evacuate vulnerable population
+400,Krishna Dam,Maharashtra,Narmada,Village_400,17.828097,87.418764,326.0,16155.8,7.17,854.2,1835.1,18,61.76,3.16,1.74,9.86,312,0.707,Critical,Not Recommended,Immediate,Immediate evacuation
+401,Narmada Dam,Karnataka,Kaveri,Village_401,21.591818,86.64604,333.5,6552.7,15.17,1113.8,1976.5,28,17.93,3.47,2.38,2.09,333,0.845,Critical,Not Recommended,Immediate,Immediate evacuation
+402,Krishna Dam,Andhra Pradesh,Narmada,Village_402,31.756638,81.955807,218.3,5083.0,4.16,269.1,991.3,9,26.32,1.56,1.53,4.78,54,0.478,Medium,Not Recommended,Moderate,Monitor and prepare
+403,Kaveri Dam,Telangana,Mahanadi,Village_403,21.437853,85.374778,279.2,1238.9,12.81,666.7,203.3,8,79.17,2.96,1.52,14.47,25,0.526,High,Not Recommended,High,Evacuate vulnerable population
+404,Tungabhadra Dam,Karnataka,Krishna,Village_404,28.396492,75.276123,327.4,5998.5,11.07,100.9,128.5,1,73.51,2.82,2.28,8.96,34,0.582,High,Not Recommended,High,Evacuate vulnerable population
+405,Mahanadi Dam,Odisha,Alaknanda,Village_405,18.346861,79.377835,228.6,14774.9,4.76,1124.3,2371.4,16,5.2,2.57,2.77,0.52,67,0.749,Critical,Not Recommended,Immediate,Immediate evacuation
+406,Godavari Dam,Telangana,Kaveri,Village_406,31.824268,88.97191,27.8,2798.1,4.01,814.6,713.3,26,85.42,1.16,1.79,13.26,36,0.404,Medium,Not Recommended,Moderate,Monitor and prepare
+407,Kaveri Dam,Karnataka,Godavari,Village_407,18.750439,81.199373,88.8,15658.9,2.7,532.8,500.7,15,39.96,3.03,1.4,7.93,21,0.501,High,Not Recommended,High,Evacuate vulnerable population
+408,Narmada Dam,Himachal Pradesh,Godavari,Village_408,25.854703,77.879032,94.5,7140.1,7.82,272.5,925.9,18,46.21,2.63,1.71,7.51,211,0.531,High,Not Recommended,High,Evacuate vulnerable population
+409,Narmada Dam,Himachal Pradesh,Kaveri,Village_409,30.351431,83.668268,124.5,17181.5,18.9,354.6,2675.7,19,26.83,2.99,2.7,2.76,546,0.747,Critical,Not Recommended,Immediate,Immediate evacuation
+410,Tungabhadra Dam,Odisha,Mahanadi,Village_410,22.427411,77.952707,289.6,13487.1,3.88,626.5,2053.8,7,42.93,2.24,1.74,6.85,356,0.61,High,Not Recommended,High,Evacuate vulnerable population
+411,Mahanadi Dam,Maharashtra,Tungabhadra,Village_411,23.332678,77.625528,292.0,12517.3,12.94,447.9,1968.1,4,21.91,3.5,1.28,4.76,272,0.658,High,Not Recommended,High,Evacuate vulnerable population
+412,Krishna Dam,Maharashtra,Tungabhadra,Village_412,28.873375,81.327998,218.1,7967.8,3.17,718.1,2820.8,23,8.67,1.79,1.38,1.74,167,0.632,High,Not Recommended,High,Evacuate vulnerable population
+413,Tungabhadra Dam,Himachal Pradesh,Mahanadi,Village_413,17.920159,81.003114,19.7,13434.3,15.17,980.0,2730.1,23,78.39,1.83,1.33,16.37,301,0.494,Medium,Not Recommended,Moderate,Monitor and prepare
+414,Mahanadi Dam,Maharashtra,Kaveri,Village_414,21.022199,74.274547,282.5,1165.0,15.81,675.4,2437.4,22,69.91,1.71,1.53,12.69,704,0.607,High,Not Recommended,High,Evacuate vulnerable population
+415,Godavari Dam,Telangana,Alaknanda,Village_415,25.252552,81.925469,213.5,14278.3,14.91,610.5,1688.3,14,4.73,2.24,1.1,1.19,375,0.556,High,Not Recommended,High,Evacuate vulnerable population
+416,Godavari Dam,Odisha,Mahanadi,Village_416,27.567504,74.87225,217.4,17470.6,2.03,1079.7,2780.8,8,29.2,2.12,2.38,3.41,475,0.668,High,Not Recommended,High,Evacuate vulnerable population
+417,Tungabhadra Dam,Andhra Pradesh,Godavari,Village_417,25.412949,78.274904,30.9,8986.9,11.36,783.6,1929.5,26,89.35,2.33,0.94,26.4,87,0.443,Medium,Not Recommended,Moderate,Monitor and prepare
+418,Alaknanda Dam,Odisha,Godavari,Village_418,21.289106,79.739792,324.6,10441.5,9.89,210.0,2690.5,1,86.1,3.02,1.64,14.58,662,0.658,High,Not Recommended,High,Evacuate vulnerable population
+419,Godavari Dam,Himachal Pradesh,Alaknanda,Village_419,18.561424,75.569183,341.0,14554.7,9.24,227.5,314.2,3,60.77,2.77,1.61,10.48,76,0.547,High,Not Recommended,High,Evacuate vulnerable population
+420,Krishna Dam,Karnataka,Tungabhadra,Village_420,21.140661,73.212396,39.6,5390.5,17.08,319.1,312.2,15,27.35,1.73,2.22,3.42,26,0.454,Medium,Not Recommended,Moderate,Monitor and prepare
+421,Mahanadi Dam,Telangana,Alaknanda,Village_421,22.837481,82.706146,100.8,12679.1,3.63,214.8,2399.4,5,72.98,2.98,2.55,7.95,519,0.646,High,Not Recommended,High,Evacuate vulnerable population
+422,Tungabhadra Dam,Karnataka,Mahanadi,Village_422,31.485006,74.913905,150.5,14871.8,4.81,267.9,1750.6,19,80.46,2.41,2.08,10.74,423,0.6,High,Not Recommended,High,Evacuate vulnerable population
+423,Narmada Dam,Telangana,Mahanadi,Village_423,20.496886,76.147817,286.5,5210.8,19.51,267.6,369.0,22,36.53,3.16,0.91,11.15,67,0.566,High,Not Recommended,High,Evacuate vulnerable population
+424,Krishna Dam,Maharashtra,Narmada,Village_424,29.564566,84.064598,334.0,12047.9,18.24,450.2,1443.0,13,24.69,3.73,2.43,2.82,99,0.786,Critical,Not Recommended,Immediate,Immediate evacuation
+425,Godavari Dam,Telangana,Krishna,Village_425,19.886149,75.755595,48.7,14014.0,18.71,451.7,952.2,12,56.24,2.65,2.07,7.55,147,0.519,High,Not Recommended,High,Evacuate vulnerable population
+426,Kaveri Dam,Uttarakhand,Narmada,Village_426,20.915474,83.177687,101.2,3744.0,19.51,1164.7,1559.7,21,95.35,2.69,2.18,12.15,128,0.599,High,Not Recommended,High,Evacuate vulnerable population
+427,Krishna Dam,Himachal Pradesh,Godavari,Village_427,16.798855,74.26629,19.9,15163.7,7.23,836.0,1792.5,16,53.25,2.31,2.3,6.43,64,0.559,High,Not Recommended,High,Evacuate vulnerable population
+428,Alaknanda Dam,Himachal Pradesh,Tungabhadra,Village_428,22.094165,79.430538,154.2,15051.1,9.64,736.7,2122.2,8,32.91,2.7,2.13,4.29,302,0.628,High,Not Recommended,High,Evacuate vulnerable population
+429,Godavari Dam,Karnataka,Krishna,Village_429,26.761298,80.150215,109.9,3997.6,5.41,803.9,2298.8,27,66.46,1.89,1.7,10.86,467,0.574,High,Not Recommended,High,Evacuate vulnerable population
+430,Narmada Dam,Uttarakhand,Alaknanda,Village_430,30.388082,86.044558,178.3,8870.1,2.3,797.8,1226.6,17,85.23,2.89,1.44,16.44,172,0.548,High,Not Recommended,High,Evacuate vulnerable population
+431,Alaknanda Dam,Telangana,Mahanadi,Village_431,18.126525,74.515135,245.7,13984.8,11.13,856.4,1505.6,10,11.5,3.17,2.46,1.3,195,0.709,Critical,Not Recommended,Immediate,Immediate evacuation
+432,Narmada Dam,Andhra Pradesh,Alaknanda,Village_432,26.639551,87.449266,194.2,8252.9,4.75,1053.8,1689.9,6,86.48,1.55,1.2,20.02,41,0.418,Medium,Not Recommended,Moderate,Monitor and prepare
+433,Kaveri Dam,Karnataka,Kaveri,Village_433,20.050855,87.234032,15.8,14944.9,6.11,608.3,2508.5,16,25.75,2.69,1.68,4.26,470,0.582,High,Not Recommended,High,Evacuate vulnerable population
+434,Mahanadi Dam,Odisha,Krishna,Village_434,28.988314,77.742286,26.0,6286.8,5.85,68.3,810.0,13,88.85,1.79,1.4,17.63,175,0.364,Medium,Not Recommended,Moderate,Monitor and prepare
+435,Godavari Dam,Odisha,Mahanadi,Village_435,28.369637,78.596712,204.1,15276.4,10.88,478.2,1704.7,28,39.87,2.69,2.1,5.27,133,0.691,High,Not Recommended,High,Evacuate vulnerable population
+436,Alaknanda Dam,Telangana,Krishna,Village_436,19.837693,88.533836,244.5,6528.9,5.17,327.5,1375.6,25,87.28,3.1,1.06,22.87,126,0.577,High,Not Recommended,High,Evacuate vulnerable population
+437,Godavari Dam,Himachal Pradesh,Tungabhadra,Village_437,29.649544,83.77164,93.0,7301.9,19.98,747.5,984.2,9,72.06,2.04,1.36,14.72,168,0.412,Medium,Not Recommended,Moderate,Monitor and prepare
+438,Krishna Dam,Maharashtra,Godavari,Village_438,22.856462,86.286926,271.6,12829.4,9.79,852.6,167.9,28,43.45,3.17,2.32,5.2,47,0.693,High,Not Recommended,High,Evacuate vulnerable population
+439,Mahanadi Dam,Himachal Pradesh,Mahanadi,Village_439,19.04595,80.566188,225.3,6080.2,16.14,1034.3,1018.9,20,49.09,2.6,1.91,7.14,170,0.612,High,Not Recommended,High,Evacuate vulnerable population
+440,Godavari Dam,Himachal Pradesh,Godavari,Village_440,22.186335,79.564349,174.3,10250.9,19.66,1001.2,268.8,10,66.68,2.95,1.8,10.29,30,0.524,High,Not Recommended,High,Evacuate vulnerable population
+441,Narmada Dam,Himachal Pradesh,Narmada,Village_441,20.024804,79.550003,282.7,2348.4,4.3,81.8,2593.9,26,7.46,1.95,0.83,2.5,578,0.628,High,Not Recommended,High,Evacuate vulnerable population
+442,Godavari Dam,Odisha,Tungabhadra,Village_442,22.098023,83.338395,209.6,3226.9,17.44,90.5,506.3,21,37.97,2.64,2.21,4.77,83,0.615,High,Not Recommended,High,Evacuate vulnerable population
+443,Krishna Dam,Telangana,Mahanadi,Village_443,28.386539,80.916788,330.8,14325.1,18.92,930.8,305.5,21,78.83,2.45,2.08,10.53,62,0.616,High,Not Recommended,High,Evacuate vulnerable population
+444,Tungabhadra Dam,Odisha,Alaknanda,Village_444,23.044454,85.329773,215.3,17464.5,17.12,372.0,2235.7,3,46.06,3.4,1.43,8.95,144,0.625,High,Not Recommended,High,Evacuate vulnerable population
+445,Alaknanda Dam,Himachal Pradesh,Kaveri,Village_445,20.058451,83.265247,94.9,9013.1,2.77,701.8,1480.9,20,2.69,1.45,1.6,0.47,131,0.499,Medium,Not Recommended,Moderate,Monitor and prepare
+446,Godavari Dam,Odisha,Krishna,Village_446,24.669317,86.297939,37.6,2699.1,12.1,1131.4,313.5,21,15.93,2.38,1.9,2.33,50,0.499,Medium,Not Recommended,Moderate,Monitor and prepare
+447,Godavari Dam,Uttarakhand,Godavari,Village_447,29.332032,81.364015,44.9,9556.4,18.61,608.6,863.9,26,17.88,3.19,1.21,4.1,83,0.548,High,Not Recommended,High,Evacuate vulnerable population
+448,Kaveri Dam,Odisha,Alaknanda,Village_448,27.988815,74.822023,349.2,17148.8,17.87,196.9,2432.6,2,59.78,4.14,1.6,10.38,153,0.748,Critical,Not Recommended,Immediate,Immediate evacuation
+449,Alaknanda Dam,Odisha,Krishna,Village_449,18.970433,84.356177,305.1,16389.6,15.21,711.7,375.4,9,53.99,3.4,2.08,7.21,93,0.644,High,Not Recommended,High,Evacuate vulnerable population
+450,Alaknanda Dam,Telangana,Kaveri,Village_450,30.514596,85.598823,341.7,12404.0,16.83,898.6,1564.2,15,46.02,2.47,1.86,6.87,428,0.66,High,Not Recommended,High,Evacuate vulnerable population
+451,Godavari Dam,Maharashtra,Narmada,Village_451,25.537184,83.437729,23.7,17022.5,6.52,944.0,157.8,14,8.81,3.09,1.65,1.48,29,0.496,Medium,Not Recommended,Moderate,Monitor and prepare
+452,Mahanadi Dam,Karnataka,Alaknanda,Village_452,23.86469,82.100578,237.0,10613.1,11.28,1007.1,1107.1,13,13.87,2.18,2.26,1.7,144,0.611,High,Not Recommended,High,Evacuate vulnerable population
+453,Krishna Dam,Telangana,Krishna,Village_453,26.253491,80.205225,262.7,421.0,2.42,429.3,495.8,8,8.36,1.73,1.94,1.2,85,0.522,High,Not Recommended,High,Evacuate vulnerable population
+454,Alaknanda Dam,Andhra Pradesh,Narmada,Village_454,25.8457,86.853988,277.5,16394.4,10.38,1177.4,528.8,16,19.03,3.46,1.18,4.48,23,0.612,High,Not Recommended,High,Evacuate vulnerable population
+455,Tungabhadra Dam,Telangana,Tungabhadra,Village_455,29.691458,82.905345,158.2,4111.3,2.46,487.2,379.9,11,32.53,2.06,2.39,3.78,53,0.528,High,Not Recommended,High,Evacuate vulnerable population
+456,Godavari Dam,Odisha,Krishna,Village_456,18.505104,76.59267,57.6,634.7,13.44,347.7,348.0,7,43.14,2.04,0.63,19.02,83,0.292,Low,Not Recommended,Low,Monitor and prepare
+457,Godavari Dam,Telangana,Tungabhadra,Village_457,18.348983,74.550407,182.8,7767.5,18.7,1000.4,318.7,10,36.35,1.82,2.21,4.57,27,0.5,High,Not Recommended,High,Evacuate vulnerable population
+458,Godavari Dam,Himachal Pradesh,Kaveri,Village_458,31.428317,76.42228,231.1,15536.8,11.86,1127.1,1338.5,19,89.36,2.34,1.06,23.42,341,0.494,Medium,Not Recommended,Moderate,Monitor and prepare
+459,Narmada Dam,Maharashtra,Tungabhadra,Village_459,19.736643,78.725137,334.2,6382.0,13.83,1095.6,421.5,18,80.67,1.99,0.86,26.05,46,0.442,Medium,Not Recommended,Moderate,Monitor and prepare
+460,Mahanadi Dam,Andhra Pradesh,Mahanadi,Village_460,18.13542,78.015516,272.2,5995.1,3.45,801.8,2610.0,19,8.37,2.92,2.25,1.03,258,0.775,Critical,Not Recommended,Immediate,Immediate evacuation
+461,Mahanadi Dam,Telangana,Tungabhadra,Village_461,31.172006,74.260089,175.5,6098.2,15.58,1088.3,1668.9,6,70.31,1.64,1.06,18.42,97,0.41,Medium,Not Recommended,Moderate,Monitor and prepare
+462,Krishna Dam,Karnataka,Mahanadi,Village_462,22.523167,74.164005,293.9,8277.3,18.52,548.6,867.7,5,89.08,2.8,1.89,13.09,217,0.575,High,Not Recommended,High,Evacuate vulnerable population
+463,Kaveri Dam,Maharashtra,Narmada,Village_463,31.033045,82.104097,231.5,13636.1,8.25,917.7,1122.2,3,30.64,2.31,2.43,3.5,42,0.59,High,Not Recommended,High,Evacuate vulnerable population
+464,Krishna Dam,Odisha,Tungabhadra,Village_464,14.558852,79.866126,20.5,11275.1,5.76,1149.4,312.9,12,29.96,1.78,1.28,6.5,85,0.361,Medium,Not Recommended,Moderate,Monitor and prepare
+465,Kaveri Dam,Himachal Pradesh,Tungabhadra,Village_465,23.425889,80.165739,126.7,4144.4,15.26,1009.5,1560.3,16,23.03,2.44,1.11,5.76,449,0.519,High,Not Recommended,High,Evacuate vulnerable population
+466,Godavari Dam,Telangana,Narmada,Village_466,17.359477,87.143713,99.0,6405.8,14.2,118.9,1114.1,4,53.42,2.67,2.33,6.37,289,0.545,High,Not Recommended,High,Evacuate vulnerable population
+467,Kaveri Dam,Odisha,Tungabhadra,Village_467,21.246281,78.794729,150.0,9034.2,12.49,435.2,2132.0,11,90.86,3.15,2.53,9.98,249,0.678,High,Not Recommended,High,Evacuate vulnerable population
+468,Alaknanda Dam,Uttarakhand,Alaknanda,Village_468,25.08071,75.123197,155.8,13187.9,12.77,991.9,1119.0,22,56.2,1.94,1.79,8.72,219,0.534,High,Not Recommended,High,Evacuate vulnerable population
+469,Tungabhadra Dam,Karnataka,Godavari,Village_469,25.185952,73.888078,50.2,16497.8,10.41,436.9,2932.4,8,41.78,2.14,1.37,8.47,572,0.516,High,Not Recommended,High,Evacuate vulnerable population
+470,Godavari Dam,Karnataka,Kaveri,Village_470,31.99058,85.854607,127.5,11018.7,19.39,664.7,2880.6,15,93.49,2.47,1.83,14.19,824,0.608,High,Not Recommended,High,Evacuate vulnerable population
+471,Alaknanda Dam,Karnataka,Narmada,Village_471,27.218783,76.901651,138.7,6736.3,14.25,559.6,2185.4,2,22.61,3.17,2.44,2.57,611,0.664,High,Not Recommended,High,Evacuate vulnerable population
+472,Kaveri Dam,Maharashtra,Tungabhadra,Village_472,21.861997,83.833979,104.8,17638.3,19.74,1184.0,1723.9,18,93.95,2.37,2.68,9.74,378,0.62,High,Not Recommended,High,Evacuate vulnerable population
+473,Alaknanda Dam,Maharashtra,Tungabhadra,Village_473,22.294523,74.498286,278.7,3215.3,4.53,209.1,575.0,25,46.32,2.78,0.94,13.69,63,0.551,High,Not Recommended,High,Evacuate vulnerable population
+474,Tungabhadra Dam,Andhra Pradesh,Kaveri,Village_474,31.798831,87.606624,75.3,15839.5,3.08,355.0,296.4,11,33.47,2.33,2.08,4.47,20,0.483,Medium,Not Recommended,Moderate,Monitor and prepare
+475,Mahanadi Dam,Andhra Pradesh,Mahanadi,Village_475,14.975691,79.076035,222.6,7051.8,2.18,101.5,1108.5,3,85.46,2.54,0.78,30.44,290,0.395,Medium,Not Recommended,Moderate,Monitor and prepare
+476,Narmada Dam,Odisha,Godavari,Village_476,24.423644,78.693058,331.9,17073.4,4.48,719.8,725.9,12,61.65,3.54,1.13,15.15,24,0.598,High,Not Recommended,High,Evacuate vulnerable population
+477,Godavari Dam,Uttarakhand,Krishna,Village_477,20.401927,78.100355,193.3,3428.9,17.18,63.7,2556.1,4,55.25,2.14,2.09,7.34,614,0.6,High,Not Recommended,High,Evacuate vulnerable population
+478,Alaknanda Dam,Himachal Pradesh,Kaveri,Village_478,28.722354,88.544163,309.8,7149.2,13.21,360.8,1827.6,27,26.08,2.86,1.94,3.73,469,0.744,Critical,Not Recommended,Immediate,Immediate evacuation
+479,Kaveri Dam,Uttarakhand,Alaknanda,Village_479,31.69029,79.983805,321.6,1547.3,7.69,237.1,2382.3,2,72.45,2.17,2.13,9.45,608,0.638,High,Not Recommended,High,Evacuate vulnerable population
+480,Mahanadi Dam,Andhra Pradesh,Godavari,Village_480,30.421636,83.872407,43.8,16242.1,3.9,531.5,459.1,28,65.67,1.33,1.95,9.35,134,0.441,Medium,Not Recommended,Moderate,Monitor and prepare
+481,Alaknanda Dam,Himachal Pradesh,Kaveri,Village_481,15.521788,74.910038,58.6,2692.6,19.38,1180.8,670.0,7,3.13,1.3,1.48,0.59,82,0.378,Medium,Not Recommended,Moderate,Monitor and prepare
+482,Narmada Dam,Uttarakhand,Krishna,Village_482,20.272205,87.440551,215.6,10677.2,19.37,1132.4,801.8,11,63.32,2.41,1.93,9.11,153,0.548,High,Not Recommended,High,Evacuate vulnerable population
+483,Kaveri Dam,Telangana,Krishna,Village_483,18.259239,76.277458,171.4,4309.1,16.89,320.5,2835.6,11,88.4,1.93,1.64,14.97,495,0.557,High,Not Recommended,High,Evacuate vulnerable population
+484,Godavari Dam,Himachal Pradesh,Kaveri,Village_484,28.902684,83.906101,34.1,17167.3,6.95,725.1,2771.7,6,94.09,2.31,2.44,10.71,495,0.576,High,Not Recommended,High,Evacuate vulnerable population
+485,Kaveri Dam,Telangana,Mahanadi,Village_485,18.993204,85.825044,35.9,12182.3,19.54,755.6,1921.7,5,82.4,3.3,2.44,9.38,82,0.604,High,Not Recommended,High,Evacuate vulnerable population
+486,Mahanadi Dam,Andhra Pradesh,Kaveri,Village_486,15.769605,80.871033,85.2,8430.6,12.89,529.9,1235.2,8,69.88,2.02,1.09,17.81,31,0.387,Medium,Not Recommended,Moderate,Monitor and prepare
+487,Tungabhadra Dam,Telangana,Godavari,Village_487,17.73398,85.685718,252.9,928.1,17.38,920.7,832.8,22,41.1,2.44,1.65,6.92,87,0.592,High,Not Recommended,High,Evacuate vulnerable population
+488,Mahanadi Dam,Uttarakhand,Narmada,Village_488,24.676683,87.585975,167.5,2392.3,19.56,739.8,854.9,10,43.7,2.21,0.96,12.64,226,0.431,Medium,Not Recommended,Moderate,Monitor and prepare
+489,Krishna Dam,Telangana,Mahanadi,Village_489,26.321762,82.995455,285.1,11639.7,18.88,212.9,687.3,22,36.42,3.18,1.11,9.11,177,0.604,High,Not Recommended,High,Evacuate vulnerable population
+490,Tungabhadra Dam,Himachal Pradesh,Alaknanda,Village_490,15.337773,78.361252,270.2,8477.1,17.18,440.4,748.5,12,89.76,3.57,1.44,17.32,27,0.59,High,Not Recommended,High,Evacuate vulnerable population
+491,Alaknanda Dam,Odisha,Tungabhadra,Village_491,30.418649,82.973408,334.2,13434.8,10.52,808.9,721.4,6,79.76,2.67,2.22,9.98,163,0.614,High,Not Recommended,High,Evacuate vulnerable population
+492,Narmada Dam,Karnataka,Godavari,Village_492,30.799125,76.67523,132.9,11579.8,7.77,670.3,1736.0,11,84.69,2.98,1.82,12.93,259,0.578,High,Not Recommended,High,Evacuate vulnerable population
+493,Tungabhadra Dam,Andhra Pradesh,Mahanadi,Village_493,16.752326,85.294039,150.6,1171.2,8.44,551.0,1084.3,23,75.95,1.49,0.69,30.58,189,0.352,Medium,Not Recommended,Moderate,Monitor and prepare
+494,Tungabhadra Dam,Odisha,Kaveri,Village_494,26.060325,78.608082,257.8,971.5,14.13,507.3,1223.0,5,49.2,2.29,0.94,14.54,227,0.469,Medium,Not Recommended,Moderate,Monitor and prepare
+495,Kaveri Dam,Karnataka,Kaveri,Village_495,31.972132,78.233384,132.6,5285.4,17.35,544.9,216.9,16,8.81,3.16,1.01,2.42,9,0.508,High,Not Recommended,High,Evacuate vulnerable population
+496,Narmada Dam,Himachal Pradesh,Narmada,Village_496,26.999118,80.840797,225.5,10407.5,5.81,501.1,1263.4,15,75.37,1.62,1.93,10.85,146,0.528,High,Not Recommended,High,Evacuate vulnerable population
+497,Kaveri Dam,Uttarakhand,Krishna,Village_497,28.958516,86.811376,333.4,3646.7,14.63,1064.4,2429.3,14,35.56,3.0,1.24,7.97,283,0.685,High,Not Recommended,High,Evacuate vulnerable population
+498,Mahanadi Dam,Himachal Pradesh,Tungabhadra,Village_498,28.76111,77.820566,34.0,8716.1,15.81,563.2,253.0,7,50.04,2.75,1.82,7.64,63,0.449,Medium,Not Recommended,Moderate,Monitor and prepare
+499,Kaveri Dam,Telangana,Narmada,Village_499,31.321871,83.281911,128.9,13243.6,8.94,574.9,1303.7,16,10.67,1.87,1.31,2.26,41,0.493,Medium,Not Recommended,Moderate,Monitor and prepare
+500,Godavari Dam,Uttarakhand,Krishna,Village_500,16.4696,75.357218,344.6,7673.9,10.25,1126.7,1210.7,29,73.53,2.92,2.33,8.77,253,0.751,Critical,Not Recommended,Immediate,Immediate evacuation

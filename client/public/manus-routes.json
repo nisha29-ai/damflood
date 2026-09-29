@@ -1,0 +1,17 @@
+{
+  "routes": [
+    { "path": "/", "title": "Dashboard" },
+    { "path": "/map", "title": "Interactive GIS Flood Map" },
+    { "path": "/simulation", "title": "Dam Break Demo Simulation" },
+    { "path": "/risk", "title": "AI Risk Analysis" },
+    { "path": "/population", "title": "Population & Infrastructure Risk" },
+    { "path": "/affected", "title": "Affected Area Analysis" },
+    { "path": "/safe-zones", "title": "Safe Zone Recommendation" },
+    { "path": "/evacuation", "title": "Evacuation Recommendation" },
+    { "path": "/emergency", "title": "Emergency Dashboard" },
+    { "path": "/charts", "title": "Interactive Charts" },
+    { "path": "/upload", "title": "CSV Dataset Upload" },
+    { "path": "/reports", "title": "PDF Reports" },
+    { "path": "/404", "title": "Not Found" }
+  ]
+}
